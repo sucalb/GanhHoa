@@ -31,4 +31,4 @@ tim-kiem.html?q=...&dip=...        Tìm kiếm, tìm theo dịp
 - Đặt hoa: người gửi/nhận, quận (tính phí giao), ngày + khung giờ, hỏa tốc, lời nhắn thiệp có xem trước, COD/chuyển khoản/MoMo.
 - Hiệu ứng: màn chờ, hero “mở cửa hiên” khi cuộn, chữ hiện từng từ, chồng thẻ kéo thả, cuộn ngang, hoa bay vào giỏ, chuyển trang, hoa rơi khi đặt xong.
 
-Ảnh hoa: ảnh chụp thật do khách cung cấp. Tên tiệm “Hiên Hoa” là giả định cho bài tập.
+Ảnh hoa: ảnh chụp thật do khách cung cấp. Tên tiệm “Gánh Hoa” là giả định cho bài tập.
