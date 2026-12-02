@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="vi"><!-- InstanceBegin template="/Templates/khung-hien-hoa.dwt" codeOutsideHTMLIsLocked="false" -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- InstanceBeginEditable name="tieu_de" -->
+<title>Tìm hoa theo dịp – Hiên Hoa</title>
+<meta name="description" content="Hiên Hoa – tiệm hoa tươi thiết kế tại Hà Nội. Bó hoa, hoa cưới, hoa khai trương, giỏ hàng, bình hoa, hộp hoa giao trong 2 giờ.">
+<!-- InstanceEndEditable -->
+<script>try{if(sessionStorage.getItem("hh_seen"))document.documentElement.className+=" seen";if(sessionStorage.getItem("hh_tr"))document.documentElement.className+=" tr"}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Manrope:wght@400;500;600;700;800&family=Dancing+Script:wght@500&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" href="assets/img/favicon.png">
+<!-- InstanceBeginEditable name="head_rieng" --><!-- InstanceEndEditable -->
+</head>
+<body>
+<div class="loader" id="loader" aria-hidden="true"><div class="loader__inner">
+  <div class="loader__word"><span style="animation-delay:.05s">H</span><span style="animation-delay:.1s">i</span><span style="animation-delay:.15s">ê</span><span style="animation-delay:.2s">n</span><span style="animation-delay:.25s">&nbsp;</span><span style="animation-delay:.3s">H</span><span style="animation-delay:.35s">o</span><span style="animation-delay:.4s">a</span></div>
+  <div class="loader__bar"><i></i></div><div class="loader__count">000</div></div></div>
+<div class="curtain" id="curtain"></div>
+<div class="notice"><div class="notice__track">
+  <p>Giao hoa nội thành Hà Nội trong <b>2 giờ</b></p>
+  <p>Miễn phí giao cho đơn từ <b>800.000đ</b></p>
+  <p>Nhập <b>HIENHOA10</b> giảm 10% đơn hoa đầu tiên</p>
+</div></div>
+<header class="hd" id="hd">
+  <div class="wrap hd__in">
+    <nav class="hd__nav" aria-label="Menu chính">
+      <button class="hd__ico hd__burger" type="button" data-act="menu" aria-label="Mở menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h16M4 16h11"/></svg></button>
+      <div class="hd__dd"><button type="button">Cửa hàng</button>
+        <div class="mega"><div class="mega__in">
+        <a href="bo-hoa.html"><figure><img src="assets/img/hoa/h13.jpg" alt="" loading="lazy"></figure><b>Bó hoa</b><small>17 mẫu</small></a>
+        <a href="hoa-cuoi.html"><figure><img src="assets/img/hoa/h39.jpg" alt="" loading="lazy"></figure><b>Hoa cưới</b><small>10 mẫu</small></a>
+        <a href="hoa-khai-truong.html"><figure><img src="assets/img/hoa/h19.jpg" alt="" loading="lazy"></figure><b>Hoa khai trương</b><small>7 mẫu</small></a>
+        <a href="gio-hoa.html"><figure><img src="assets/img/hoa/h65.jpg" alt="" loading="lazy"></figure><b>Giỏ hoa</b><small>10 mẫu</small></a>
+        <a href="binh-hoa.html"><figure><img src="assets/img/hoa/h60.jpg" alt="" loading="lazy"></figure><b>Bình hoa</b><small>16 mẫu</small></a>
+        <a href="hop-hoa.html"><figure><img src="assets/img/hoa/h58.jpg" alt="" loading="lazy"></figure><b>Hộp hoa</b><small>14 mẫu</small></a>
+        </div></div>
+      </div>
+      <a href="hoa-cuoi.html">Hoa cưới</a>
+      <a href="hoa-khai-truong.html">Khai trương</a>
+      <a href="tim-kiem.html">Theo dịp</a>
+    </nav>
+    <a class="hd__logo" href="index.html" aria-label="Hiên Hoa – trang chủ"><img class="lg-dark" src="assets/img/logo-hien-hoa.png" alt="Hiên Hoa" width="166" height="46"><img class="lg-light" src="assets/img/logo-hien-hoa-sang.png" alt="" width="166" height="46"></a>
+    <div class="hd__tools">
+      <a class="hd__phone link-u" href="tel:0987123456">0987 123 456</a>
+      <button class="hd__ico" type="button" data-act="search" aria-label="Tìm kiếm"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4-4"/></svg></button>
+      <a class="hd__ico hd__cart" href="gio-hang.html" data-act="cart" aria-label="Giỏ hàng"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><em data-count hidden>0</em></a>
+    </div>
+  </div>
+</header>
+<nav class="mnav" id="mnav" aria-label="Menu điện thoại">
+  <button class="mnav__close" type="button" data-act="close" aria-label="Đóng">×</button>
+  <a href="index.html">Trang chủ<small>✿</small></a>
+  <a href="bo-hoa.html">Bó hoa<small>17 mẫu</small></a>
+  <a href="hoa-cuoi.html">Hoa cưới<small>10 mẫu</small></a>
+  <a href="hoa-khai-truong.html">Hoa khai trương<small>7 mẫu</small></a>
+  <a href="gio-hoa.html">Giỏ hoa<small>10 mẫu</small></a>
+  <a href="binh-hoa.html">Bình hoa<small>16 mẫu</small></a>
+  <a href="hop-hoa.html">Hộp hoa<small>14 mẫu</small></a>
+  <a href="gio-hang.html">Giỏ hàng<small data-count>0</small></a>
+  <p class="mnav__foot">Hotline 0987 123 456 · Mở cửa 7:00 – 21:30</p>
+</nav>
+<div class="search" id="search" role="dialog" aria-label="Tìm kiếm hoa">
+  <button class="search__close" type="button" data-act="close" aria-label="Đóng">×</button>
+  <div class="search__box">
+    <form action="tim-kiem.html" method="get"><input id="searchIn" name="q" placeholder="Tìm bó hoa, hoa hồng, lan…" autocomplete="off" aria-label="Từ khóa"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4-4"/></svg></form>
+    <div class="search__tags"><a class="chip" href="tim-kiem.html?dip=sinh-nhat">Sinh nhật</a><a class="chip" href="tim-kiem.html?dip=ky-niem">Kỷ niệm</a><a class="chip" href="tim-kiem.html?dip=tinh-yeu">Tình yêu</a><a class="chip" href="tim-kiem.html?dip=chuc-mung">Chúc mừng</a><a class="chip" href="tim-kiem.html?dip=cam-on">Cảm ơn</a><a class="chip" href="tim-kiem.html?dip=tot-nghiep">Tốt nghiệp</a><a class="chip" href="tim-kiem.html?dip=cuoi-hoi">Cưới hỏi</a><a class="chip" href="tim-kiem.html?dip=khai-truong">Khai trương</a></div>
+    <div class="search__res" id="searchRes"></div>
+  </div>
+</div>
+<!-- InstanceBeginEditable name="noi_dung" -->
+<main id="page" data-page="search">
+  <div class="wrap" style="padding:50px var(--pad) 110px">
+    <nav class="crumb" aria-label="Đường dẫn"><a href="index.html">Trang chủ</a><span>Tìm kiếm</span></nav>
+    <h1 class="page-title" id="sTitle">Tìm kiếm</h1>
+    <form action="tim-kiem.html" method="get" class="coupon" style="max-width:620px"><input id="sq" name="q" placeholder="Tên hoa, màu sắc, dịp tặng…" aria-label="Từ khóa" style="text-transform:none;letter-spacing:0;font-weight:500"><button type="submit">Tìm</button></form>
+    <div class="tabs" id="sDips" style="margin:22px 0 30px"></div>
+    <div class="bar__in" style="justify-content:space-between;border-top:1px solid var(--line);margin-bottom:30px;padding:16px 0"><span class="bar__count" id="sCount"></span>
+      <select class="sel" id="sSort" aria-label="Sắp xếp"><option value="pho-bien">Phổ biến</option><option value="gia-tang">Giá tăng dần</option><option value="gia-giam">Giá giảm dần</option></select></div>
+    <div class="grid" id="sGrid"></div>
+  </div>
+</main>
+<!-- InstanceEndEditable -->
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft__top">
+      <div class="ft__news">
+        <p>Nhận lịch hoa theo mùa<br>và ưu đãi riêng mỗi tháng.</p>
+        <form id="newsForm" novalidate><input name="email" type="email" placeholder="Email của bạn" aria-label="Email"><button type="submit">Đăng ký →</button></form>
+        <small></small>
+      </div>
+      <div><h5>Cửa hàng</h5><ul>
+        <li><a href="bo-hoa.html">Bó hoa</a></li>
+        <li><a href="hoa-cuoi.html">Hoa cưới</a></li>
+        <li><a href="hoa-khai-truong.html">Hoa khai trương</a></li>
+        <li><a href="gio-hoa.html">Giỏ hoa</a></li>
+        <li><a href="binh-hoa.html">Bình hoa</a></li>
+        <li><a href="hop-hoa.html">Hộp hoa</a></li>
+      </ul></div>
+      <div><h5>Hỗ trợ</h5><ul>
+        <li><a href="gio-hang.html">Giỏ hàng của bạn</a></li>
+        <li><a href="tim-kiem.html">Tìm hoa theo dịp</a></li>
+        <li><a href="#">Chính sách giao hoa</a></li>
+        <li><a href="#">Đổi hoa trong 8 giờ</a></li>
+        <li><a href="#">Bảo mật thông tin</a></li>
+      </ul></div>
+      <div><h5>Ghé tiệm</h5><ul>
+        <li>18 ngõ 12 Yên Phụ, Tây Hồ, Hà Nội</li>
+        <li>Hotline / Zalo: 0987 123 456</li>
+        <li>hello@hienhoa.vn</li>
+        <li>Mở cửa 7:00 – 21:30 mỗi ngày</li>
+      </ul><div class="ft__pay"><span>COD</span><span>VISA</span><span>MoMo</span><span>VNPAY</span><span>Chuyển khoản</span></div></div>
+    </div>
+  </div>
+  <div class="ft__big" aria-hidden="true">Hiên Hoa</div>
+  <div class="ft__bot"><div class="wrap" style="display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;width:100%"><span>© 2026 Hiên Hoa Flower Atelier · Bài tập lớn Thiết kế và triển khai website TMĐT-EC21 – Đề 2311</span><span>Ảnh: hoa thật chụp tại tiệm</span></div></div>
+</footer>
+<div class="veil" id="veil"></div>
+<aside class="drawer" id="drawer" aria-label="Giỏ hàng">
+  <div class="drawer__head"><h3>Giỏ hàng (<span id="drawerN">0</span>)</h3><button type="button" data-act="close" aria-label="Đóng">×</button></div>
+  <div class="drawer__body" id="drawerBody"></div>
+  <div class="drawer__foot" id="drawerFoot"></div>
+</aside>
+<div class="toast" id="toast" role="status"></div>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/shop.js"></script>
+<script src="assets/js/motion.js"></script>
+</body>
+<!-- InstanceEnd --></html>
