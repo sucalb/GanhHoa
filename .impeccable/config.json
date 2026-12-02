@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "buried-raster",
+        "value": "*",
+        "files": [
+          "thanh-toan.html"
+        ],
+        "createdAt": "2026-12-02T15:22:54.578Z",
+        "reason": "agent: postmark overlay is hidden until a delivery slot is stamped, then shows at .92 opacity (stateful, intentional)"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "thanh-toan.html"
+        ],
+        "createdAt": "2026-12-02T15:22:54.595Z",
+        "reason": "agent: slot labels sit centred inside circular postmarks; bounding-box measure misreads the circle"
+      }
+    ]
+  }
+}

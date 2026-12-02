@@ -1,4 +1,4 @@
-/* Hiên Hoa – dữ liệu cửa hàng (sinh tự động từ bảng sản phẩm, ảnh chụp thật tại tiệm) */
+/* Gánh Hoa – dữ liệu cửa hàng (sinh tự động từ bảng sản phẩm, ảnh chụp thật tại tiệm) */
 window.HH = {
  "danhMuc": [
   {
@@ -150,10 +150,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 55 – 60cm, ngang 35cm",
    "moTa": [
-    "Bó hoa Midnight Tropic là bó hoa gói tay theo phom dáng tự nhiên, phối lan vũ nữ vàng, lá chuối cảnh và hồng cam trên tông cam ấm áp.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Bó hoa Midnight Tropic được bó từ lan vũ nữ vàng, lá chuối cảnh và hồng cam, gói giấy Hàn Quốc và thắt nơ lụa.",
+    "Mẫu hoa tông cam, phù hợp làm quà sinh nhật, chúc mừng."
    ],
+   "maSP": "HH0001",
    "chamSoc": [
     "Tháo giấy gói, cắt vát gốc 2cm rồi cắm vào bình nước sạch.",
     "Thay nước mỗi ngày, để nơi thoáng mát, tránh nắng trực tiếp và điều hòa thổi thẳng."
@@ -184,10 +184,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 55 – 60cm, ngang 35cm",
    "moTa": [
-    "Bó hoa Sunny Noir là bó hoa gói tay theo phom dáng tự nhiên, phối hướng dương, cúc pingpong trắng và lan vũ nữ trên tông vàng rạng rỡ.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Bó hoa Sunny Noir được bó từ hướng dương, cúc pingpong trắng và lan vũ nữ, gói giấy Hàn Quốc và thắt nơ lụa.",
+    "Mẫu hoa tông vàng, phù hợp làm quà sinh nhật, tốt nghiệp."
    ],
+   "maSP": "HH0002",
    "chamSoc": [
     "Tháo giấy gói, cắt vát gốc 2cm rồi cắm vào bình nước sạch.",
     "Thay nước mỗi ngày, để nơi thoáng mát, tránh nắng trực tiếp và điều hòa thổi thẳng."
@@ -218,10 +218,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 55 – 60cm, ngang 35cm",
    "moTa": [
-    "Bó hoa Lavender Haze là bó hoa gói tay theo phom dáng tự nhiên, phối cẩm tú cầu xanh, cẩm chướng tím và cúc mẫu đơn trên tông tím mơ màng.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Bó hoa Lavender Haze được bó từ cẩm tú cầu xanh, cẩm chướng tím và cúc mẫu đơn, gói giấy Hàn Quốc và thắt nơ lụa.",
+    "Mẫu hoa tông tím, phù hợp làm quà sinh nhật, cảm ơn."
    ],
+   "maSP": "HH0003",
    "chamSoc": [
     "Tháo giấy gói, cắt vát gốc 2cm rồi cắm vào bình nước sạch.",
     "Thay nước mỗi ngày, để nơi thoáng mát, tránh nắng trực tiếp và điều hòa thổi thẳng."
@@ -252,10 +252,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 55 – 60cm, ngang 35cm",
    "moTa": [
-    "Bó hoa Rosé Blush là bó hoa gói tay theo phom dáng tự nhiên, phối hồng đỏ, lan hồ điệp tím và cẩm chướng hồng trên tông hồng ngọt và dịu.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Bó hoa Rosé Blush được bó từ hồng đỏ, lan hồ điệp tím và cẩm chướng hồng, gói giấy Hàn Quốc và thắt nơ lụa.",
+    "Mẫu hoa tông hồng, phù hợp làm quà kỷ niệm, sinh nhật."
    ],
+   "maSP": "HH0004",
    "chamSoc": [
     "Tháo giấy gói, cắt vát gốc 2cm rồi cắm vào bình nước sạch.",
     "Thay nước mỗi ngày, để nơi thoáng mát, tránh nắng trực tiếp và điều hòa thổi thẳng."
@@ -287,10 +287,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 55 – 60cm, ngang 35cm",
    "moTa": [
-    "Bó hoa Grand Amour là bó hoa gói tay theo phom dáng tự nhiên, phối hồng đỏ Ecuador, hoa môn đỏ, lan hồ điệp và cẩm tú cầu tím trên tông đỏ nồng nàn.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Bó hoa Grand Amour được bó từ hồng đỏ Ecuador, hoa môn đỏ, lan hồ điệp và cẩm tú cầu tím, gói giấy Hàn Quốc và thắt nơ lụa.",
+    "Mẫu hoa tông đỏ, phù hợp làm quà kỷ niệm, tình yêu."
    ],
+   "maSP": "HH0005",
    "chamSoc": [
     "Tháo giấy gói, cắt vát gốc 2cm rồi cắm vào bình nước sạch.",
     "Thay nước mỗi ngày, để nơi thoáng mát, tránh nắng trực tiếp và điều hòa thổi thẳng."
@@ -321,10 +321,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 55 – 60cm, ngang 35cm",
    "moTa": [
-    "Bó hoa Cloud Nine là bó hoa gói tay theo phom dáng tự nhiên, phối hồng pastel, cẩm tú cầu xanh và cúc mẫu đơn hồng trên tông hồng ngọt và dịu.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Bó hoa Cloud Nine được bó từ hồng pastel, cẩm tú cầu xanh và cúc mẫu đơn hồng, gói giấy Hàn Quốc và thắt nơ lụa.",
+    "Mẫu hoa tông hồng, phù hợp làm quà sinh nhật, tình yêu."
    ],
+   "maSP": "HH0006",
    "chamSoc": [
     "Tháo giấy gói, cắt vát gốc 2cm rồi cắm vào bình nước sạch.",
     "Thay nước mỗi ngày, để nơi thoáng mát, tránh nắng trực tiếp và điều hòa thổi thẳng."
@@ -355,10 +355,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 55 – 60cm, ngang 35cm",
    "moTa": [
-    "Bó hoa Lemon Grove là bó hoa gói tay theo phom dáng tự nhiên, phối lan vũ nữ, cúc đồng tiền vàng và hoa môn trắng trên tông vàng rạng rỡ.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Bó hoa Lemon Grove được bó từ lan vũ nữ, cúc đồng tiền vàng và hoa môn trắng, gói giấy Hàn Quốc và thắt nơ lụa.",
+    "Mẫu hoa tông vàng, phù hợp làm quà tốt nghiệp, chúc mừng."
    ],
+   "maSP": "HH0007",
    "chamSoc": [
     "Tháo giấy gói, cắt vát gốc 2cm rồi cắm vào bình nước sạch.",
     "Thay nước mỗi ngày, để nơi thoáng mát, tránh nắng trực tiếp và điều hòa thổi thẳng."
@@ -389,10 +389,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 55 – 60cm, ngang 35cm",
    "moTa": [
-    "Bó hoa Autumn Letter là bó hoa gói tay theo phom dáng tự nhiên, phối cúc mẫu đơn cam, cẩm tú cầu và lá bạc trên tông cam ấm áp.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Bó hoa Autumn Letter được bó từ cúc mẫu đơn cam, cẩm tú cầu và lá bạc, gói giấy Hàn Quốc và thắt nơ lụa.",
+    "Mẫu hoa tông cam, phù hợp làm quà cảm ơn, sinh nhật."
    ],
+   "maSP": "HH0008",
    "chamSoc": [
     "Tháo giấy gói, cắt vát gốc 2cm rồi cắm vào bình nước sạch.",
     "Thay nước mỗi ngày, để nơi thoáng mát, tránh nắng trực tiếp và điều hòa thổi thẳng."
@@ -423,10 +423,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 55 – 60cm, ngang 35cm",
    "moTa": [
-    "Bó hoa Crimson Veil là bó hoa gói tay theo phom dáng tự nhiên, phối hồng đỏ, baby trắng và cẩm chướng đỏ trên tông đỏ nồng nàn.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Bó hoa Crimson Veil được bó từ hồng đỏ, baby trắng và cẩm chướng đỏ, gói giấy Hàn Quốc và thắt nơ lụa.",
+    "Mẫu hoa tông đỏ, phù hợp làm quà tình yêu, kỷ niệm."
    ],
+   "maSP": "HH0009",
    "chamSoc": [
     "Tháo giấy gói, cắt vát gốc 2cm rồi cắm vào bình nước sạch.",
     "Thay nước mỗi ngày, để nơi thoáng mát, tránh nắng trực tiếp và điều hòa thổi thẳng."
@@ -457,10 +457,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 55 – 60cm, ngang 35cm",
    "moTa": [
-    "Bó hoa Pink Pompom là bó hoa gói tay theo phom dáng tự nhiên, phối cúc mẫu đơn hồng, cẩm chướng và hồng trứng trên tông hồng ngọt và dịu.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Bó hoa Pink Pompom được bó từ cúc mẫu đơn hồng, cẩm chướng và hồng trứng, gói giấy Hàn Quốc và thắt nơ lụa.",
+    "Mẫu hoa tông hồng, phù hợp làm quà sinh nhật, cảm ơn."
    ],
+   "maSP": "HH0010",
    "chamSoc": [
     "Tháo giấy gói, cắt vát gốc 2cm rồi cắm vào bình nước sạch.",
     "Thay nước mỗi ngày, để nơi thoáng mát, tránh nắng trực tiếp và điều hòa thổi thẳng."
@@ -491,10 +491,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 55 – 60cm, ngang 35cm",
    "moTa": [
-    "Bó hoa Velvet Jungle là bó hoa gói tay theo phom dáng tự nhiên, phối hồng đỏ đô, lá chuối cảnh và cẩm chướng trên tông đỏ nồng nàn.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Bó hoa Velvet Jungle được bó từ hồng đỏ đô, lá chuối cảnh và cẩm chướng, gói giấy Hàn Quốc và thắt nơ lụa.",
+    "Mẫu hoa tông đỏ, phù hợp làm quà chúc mừng, sinh nhật."
    ],
+   "maSP": "HH0011",
    "chamSoc": [
     "Tháo giấy gói, cắt vát gốc 2cm rồi cắm vào bình nước sạch.",
     "Thay nước mỗi ngày, để nơi thoáng mát, tránh nắng trực tiếp và điều hòa thổi thẳng."
@@ -525,10 +525,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 55 – 60cm, ngang 35cm",
    "moTa": [
-    "Bó hoa Lilac Dream là bó hoa gói tay theo phom dáng tự nhiên, phối cẩm chướng tím, hồng tím và thạch thảo trên tông tím mơ màng.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Bó hoa Lilac Dream được bó từ cẩm chướng tím, hồng tím và thạch thảo, gói giấy Hàn Quốc và thắt nơ lụa.",
+    "Mẫu hoa tông tím, phù hợp làm quà sinh nhật, cảm ơn."
    ],
+   "maSP": "HH0012",
    "chamSoc": [
     "Tháo giấy gói, cắt vát gốc 2cm rồi cắm vào bình nước sạch.",
     "Thay nước mỗi ngày, để nơi thoáng mát, tránh nắng trực tiếp và điều hòa thổi thẳng."
@@ -559,10 +559,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 55 – 60cm, ngang 35cm",
    "moTa": [
-    "Bó hoa Orchid Whisper là bó hoa gói tay theo phom dáng tự nhiên, phối lan hồ điệp tím, thược dược đỏ và lá bạc trên tông tím mơ màng.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Bó hoa Orchid Whisper được bó từ lan hồ điệp tím, thược dược đỏ và lá bạc, gói giấy Hàn Quốc và thắt nơ lụa.",
+    "Mẫu hoa tông tím, phù hợp làm quà tình yêu, cảm ơn."
    ],
+   "maSP": "HH0013",
    "chamSoc": [
     "Tháo giấy gói, cắt vát gốc 2cm rồi cắm vào bình nước sạch.",
     "Thay nước mỗi ngày, để nơi thoáng mát, tránh nắng trực tiếp và điều hòa thổi thẳng."
@@ -593,10 +593,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 55 – 60cm, ngang 35cm",
    "moTa": [
-    "Bó hoa Sweet Peach là bó hoa gói tay theo phom dáng tự nhiên, phối hồng kem, cúc tana và cẩm chướng hồng trên tông hồng ngọt và dịu.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Bó hoa Sweet Peach được bó từ hồng kem, cúc tana và cẩm chướng hồng, gói giấy Hàn Quốc và thắt nơ lụa.",
+    "Mẫu hoa tông hồng, phù hợp làm quà sinh nhật, tốt nghiệp."
    ],
+   "maSP": "HH0014",
    "chamSoc": [
     "Tháo giấy gói, cắt vát gốc 2cm rồi cắm vào bình nước sạch.",
     "Thay nước mỗi ngày, để nơi thoáng mát, tránh nắng trực tiếp và điều hòa thổi thẳng."
@@ -627,10 +627,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 55 – 60cm, ngang 35cm",
    "moTa": [
-    "Bó hoa Mauve Poème là bó hoa gói tay theo phom dáng tự nhiên, phối lan hồ điệp tím, hồng đỏ đô và lá dương xỉ trên tông tím mơ màng.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Bó hoa Mauve Poème được bó từ lan hồ điệp tím, hồng đỏ đô và lá dương xỉ, gói giấy Hàn Quốc và thắt nơ lụa.",
+    "Mẫu hoa tông tím, phù hợp làm quà tình yêu, kỷ niệm."
    ],
+   "maSP": "HH0015",
    "chamSoc": [
     "Tháo giấy gói, cắt vát gốc 2cm rồi cắm vào bình nước sạch.",
     "Thay nước mỗi ngày, để nơi thoáng mát, tránh nắng trực tiếp và điều hòa thổi thẳng."
@@ -661,10 +661,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 55 – 60cm, ngang 35cm",
    "moTa": [
-    "Bó hoa Noir Orchid là bó hoa gói tay theo phom dáng tự nhiên, phối lan hồ điệp hồng, cẩm chướng và giấy gói đen trên tông hồng ngọt và dịu.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Bó hoa Noir Orchid được bó từ lan hồ điệp hồng, cẩm chướng và giấy gói đen, gói giấy Hàn Quốc và thắt nơ lụa.",
+    "Mẫu hoa tông hồng, phù hợp làm quà kỷ niệm, tình yêu."
    ],
+   "maSP": "HH0016",
    "chamSoc": [
     "Tháo giấy gói, cắt vát gốc 2cm rồi cắm vào bình nước sạch.",
     "Thay nước mỗi ngày, để nơi thoáng mát, tránh nắng trực tiếp và điều hòa thổi thẳng."
@@ -695,10 +695,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 55 – 60cm, ngang 35cm",
    "moTa": [
-    "Bó hoa Burgundy Kiss là bó hoa gói tay theo phom dáng tự nhiên, phối hồng đỏ, cẩm chướng hồng và cúc mẫu đơn trên tông đỏ nồng nàn.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Bó hoa Burgundy Kiss được bó từ hồng đỏ, cẩm chướng hồng và cúc mẫu đơn, gói giấy Hàn Quốc và thắt nơ lụa.",
+    "Mẫu hoa tông đỏ, phù hợp làm quà tình yêu, sinh nhật."
    ],
+   "maSP": "HH0017",
    "chamSoc": [
     "Tháo giấy gói, cắt vát gốc 2cm rồi cắm vào bình nước sạch.",
     "Thay nước mỗi ngày, để nơi thoáng mát, tránh nắng trực tiếp và điều hòa thổi thẳng."
@@ -728,10 +728,10 @@ window.HH = {
    ],
    "kichThuoc": "Đường kính khoảng 25cm, cuống 18cm",
    "moTa": [
-    "Hoa cưới Pure Calla là hoa cầm tay cô dâu, bó tròn gọn với hoa môn trắng, lan hồ điệp trắng và lá bạc, cuống quấn lụa và ghim ngọc trai.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Hoa cưới Pure Calla là mẫu hoa cầm tay cô dâu, bó tròn với hoa môn trắng, lan hồ điệp trắng và lá bạc, cuống quấn ruy băng lụa.",
+    "Phù hợp cô dâu mặc váy trắng hoặc váy màu kem, chụp ảnh cưới, ăn hỏi."
    ],
+   "maSP": "HH0018",
    "chamSoc": [
     "Giữ hoa trong ngăn mát (6 – 8°C) đến lúc dùng, xịt nhẹ phun sương lên cánh.",
     "Không để cuống tiếp xúc trực tiếp với váy khi hoa còn ẩm."
@@ -761,10 +761,10 @@ window.HH = {
    ],
    "kichThuoc": "Đường kính khoảng 25cm, cuống 18cm",
    "moTa": [
-    "Hoa cưới Snow Tulip là hoa cầm tay cô dâu, bó tròn gọn với tulip trắng Hà Lan, hồng trắng và cẩm chướng, cuống quấn lụa và ghim ngọc trai.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Hoa cưới Snow Tulip là mẫu hoa cầm tay cô dâu, bó tròn với tulip trắng Hà Lan, hồng trắng và cẩm chướng, cuống quấn ruy băng lụa.",
+    "Phù hợp cô dâu mặc váy trắng hoặc váy màu kem, chụp ảnh cưới, ăn hỏi."
    ],
+   "maSP": "HH0019",
    "chamSoc": [
     "Giữ hoa trong ngăn mát (6 – 8°C) đến lúc dùng, xịt nhẹ phun sương lên cánh.",
     "Không để cuống tiếp xúc trực tiếp với váy khi hoa còn ẩm."
@@ -794,10 +794,10 @@ window.HH = {
    ],
    "kichThuoc": "Đường kính khoảng 25cm, cuống 18cm",
    "moTa": [
-    "Hoa cưới Mint Garden là hoa cầm tay cô dâu, bó tròn gọn với tulip trắng, cúc mẫu đơn và lá bạc, cuống quấn lụa và ghim ngọc trai.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Hoa cưới Mint Garden là mẫu hoa cầm tay cô dâu, bó tròn với tulip trắng, cúc mẫu đơn và lá bạc, cuống quấn ruy băng lụa.",
+    "Phù hợp cô dâu mặc váy trắng hoặc váy màu kem, chụp ảnh cưới, ăn hỏi."
    ],
+   "maSP": "HH0020",
    "chamSoc": [
     "Giữ hoa trong ngăn mát (6 – 8°C) đến lúc dùng, xịt nhẹ phun sương lên cánh.",
     "Không để cuống tiếp xúc trực tiếp với váy khi hoa còn ẩm."
@@ -827,10 +827,10 @@ window.HH = {
    ],
    "kichThuoc": "Đường kính khoảng 25cm, cuống 18cm",
    "moTa": [
-    "Hoa cưới Blush Orchid là hoa cầm tay cô dâu, bó tròn gọn với lan hồ điệp trắng, thược dược hồng phấn và hồng kem, cuống quấn lụa và ghim ngọc trai.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Hoa cưới Blush Orchid là mẫu hoa cầm tay cô dâu, bó tròn với lan hồ điệp trắng, thược dược hồng phấn và hồng kem, cuống quấn ruy băng lụa.",
+    "Phù hợp cô dâu mặc váy trắng hoặc váy màu kem, chụp ảnh cưới, ăn hỏi."
    ],
+   "maSP": "HH0021",
    "chamSoc": [
     "Giữ hoa trong ngăn mát (6 – 8°C) đến lúc dùng, xịt nhẹ phun sương lên cánh.",
     "Không để cuống tiếp xúc trực tiếp với váy khi hoa còn ẩm."
@@ -860,10 +860,10 @@ window.HH = {
    ],
    "kichThuoc": "Đường kính khoảng 25cm, cuống 18cm",
    "moTa": [
-    "Hoa cưới Peach Vow là hoa cầm tay cô dâu, bó tròn gọn với lan hồ điệp, thược dược đào và hồng trứng, cuống quấn lụa và ghim ngọc trai.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Hoa cưới Peach Vow là mẫu hoa cầm tay cô dâu, bó tròn với lan hồ điệp, thược dược đào và hồng trứng, cuống quấn ruy băng lụa.",
+    "Phù hợp cô dâu mặc váy trắng hoặc váy màu kem, chụp ảnh cưới, ăn hỏi."
    ],
+   "maSP": "HH0022",
    "chamSoc": [
     "Giữ hoa trong ngăn mát (6 – 8°C) đến lúc dùng, xịt nhẹ phun sương lên cánh.",
     "Không để cuống tiếp xúc trực tiếp với váy khi hoa còn ẩm."
@@ -893,10 +893,10 @@ window.HH = {
    ],
    "kichThuoc": "Đường kính khoảng 25cm, cuống 18cm",
    "moTa": [
-    "Hoa cưới Ivory Lace là hoa cầm tay cô dâu, bó tròn gọn với hồng kem, thạch thảo trắng và lá bạc, cuống quấn lụa và ghim ngọc trai.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Hoa cưới Ivory Lace là mẫu hoa cầm tay cô dâu, bó tròn với hồng kem, thạch thảo trắng và lá bạc, cuống quấn ruy băng lụa.",
+    "Phù hợp cô dâu mặc váy trắng hoặc váy màu kem, chụp ảnh cưới, ăn hỏi."
    ],
+   "maSP": "HH0023",
    "chamSoc": [
     "Giữ hoa trong ngăn mát (6 – 8°C) đến lúc dùng, xịt nhẹ phun sương lên cánh.",
     "Không để cuống tiếp xúc trực tiếp với váy khi hoa còn ẩm."
@@ -926,10 +926,10 @@ window.HH = {
    ],
    "kichThuoc": "Đường kính khoảng 25cm, cuống 18cm",
    "moTa": [
-    "Hoa cưới Promise là hoa cầm tay cô dâu, bó tròn gọn với tulip trắng, mẫu đơn hồng và lan hồ điệp, cuống quấn lụa và ghim ngọc trai.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Hoa cưới Promise là mẫu hoa cầm tay cô dâu, bó tròn với tulip trắng, mẫu đơn hồng và lan hồ điệp, cuống quấn ruy băng lụa.",
+    "Phù hợp cô dâu mặc váy trắng hoặc váy màu kem, chụp ảnh cưới, ăn hỏi."
    ],
+   "maSP": "HH0024",
    "chamSoc": [
     "Giữ hoa trong ngăn mát (6 – 8°C) đến lúc dùng, xịt nhẹ phun sương lên cánh.",
     "Không để cuống tiếp xúc trực tiếp với váy khi hoa còn ẩm."
@@ -959,10 +959,10 @@ window.HH = {
    ],
    "kichThuoc": "Đường kính khoảng 25cm, cuống 18cm",
    "moTa": [
-    "Hoa cưới Coral Bride là hoa cầm tay cô dâu, bó tròn gọn với hồng cam đào, lan hồ điệp và tulip hồng, cuống quấn lụa và ghim ngọc trai.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Hoa cưới Coral Bride là mẫu hoa cầm tay cô dâu, bó tròn với hồng cam đào, lan hồ điệp và tulip hồng, cuống quấn ruy băng lụa.",
+    "Phù hợp cô dâu mặc váy trắng hoặc váy màu kem, chụp ảnh cưới, ăn hỏi."
    ],
+   "maSP": "HH0025",
    "chamSoc": [
     "Giữ hoa trong ngăn mát (6 – 8°C) đến lúc dùng, xịt nhẹ phun sương lên cánh.",
     "Không để cuống tiếp xúc trực tiếp với váy khi hoa còn ẩm."
@@ -992,10 +992,10 @@ window.HH = {
    ],
    "kichThuoc": "Đường kính khoảng 25cm, cuống 18cm",
    "moTa": [
-    "Hoa cưới Calla Sunset là hoa cầm tay cô dâu, bó tròn gọn với hoa môn trắng, hồng cam và lá nhiệt đới, cuống quấn lụa và ghim ngọc trai.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Hoa cưới Calla Sunset là mẫu hoa cầm tay cô dâu, bó tròn với hoa môn trắng, hồng cam và lá nhiệt đới, cuống quấn ruy băng lụa.",
+    "Phù hợp cô dâu mặc váy trắng hoặc váy màu kem, chụp ảnh cưới, ăn hỏi."
    ],
+   "maSP": "HH0026",
    "chamSoc": [
     "Giữ hoa trong ngăn mát (6 – 8°C) đến lúc dùng, xịt nhẹ phun sương lên cánh.",
     "Không để cuống tiếp xúc trực tiếp với váy khi hoa còn ẩm."
@@ -1025,10 +1025,10 @@ window.HH = {
    ],
    "kichThuoc": "Đường kính khoảng 25cm, cuống 18cm",
    "moTa": [
-    "Hoa cưới Tropic Bride là hoa cầm tay cô dâu, bó tròn gọn với hoa môn hồng, lá nhiệt đới và cẩm chướng, cuống quấn lụa và ghim ngọc trai.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Hoa cưới Tropic Bride là mẫu hoa cầm tay cô dâu, bó tròn với hoa môn hồng, lá nhiệt đới và cẩm chướng, cuống quấn ruy băng lụa.",
+    "Phù hợp cô dâu mặc váy trắng hoặc váy màu kem, chụp ảnh cưới, ăn hỏi."
    ],
+   "maSP": "HH0027",
    "chamSoc": [
     "Giữ hoa trong ngăn mát (6 – 8°C) đến lúc dùng, xịt nhẹ phun sương lên cánh.",
     "Không để cuống tiếp xúc trực tiếp với váy khi hoa còn ẩm."
@@ -1058,10 +1058,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao 1m6 – 1m8 (gồm chân kệ)",
    "moTa": [
-    "Kệ Lavender Opening là kệ hoa chúc mừng cao khoảng 1m6, cắm cẩm tú cầu tím, hồng tím và lá chuối cảnh trên chân gỗ, kèm bảng chúc mừng in tên riêng.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Kệ Lavender Opening là kệ hoa chúc mừng cao khoảng 1m6, cắm cẩm tú cầu tím, hồng tím và lá chuối cảnh, kèm băng rôn in tên người gửi.",
+    "Mẫu hoa tông tím, phù hợp làm quà khai trương."
    ],
+   "maSP": "HH0028",
    "chamSoc": [
     "Kệ hoa được cắm trên mút giữ nước, tưới thêm 200ml nước vào mút mỗi sáng.",
     "Đặt nơi có mái che, tránh nắng gắt buổi trưa để hoa tươi 4 – 5 ngày."
@@ -1092,10 +1092,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao 1m6 – 1m8 (gồm chân kệ)",
    "moTa": [
-    "Kệ Phát Lộc Hồng là kệ hoa chúc mừng cao khoảng 1m6, cắm đồng tiền hồng, lá cọ và dây thừng trang trí trên chân gỗ, kèm bảng chúc mừng in tên riêng.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Kệ Phát Lộc Hồng là kệ hoa chúc mừng cao khoảng 1m6, cắm đồng tiền hồng, lá cọ và dây thừng trang trí, kèm băng rôn in tên người gửi.",
+    "Mẫu hoa tông hồng, phù hợp làm quà khai trương."
    ],
+   "maSP": "HH0029",
    "chamSoc": [
     "Kệ hoa được cắm trên mút giữ nước, tưới thêm 200ml nước vào mút mỗi sáng.",
     "Đặt nơi có mái che, tránh nắng gắt buổi trưa để hoa tươi 4 – 5 ngày."
@@ -1126,10 +1126,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao 1m6 – 1m8 (gồm chân kệ)",
    "moTa": [
-    "Kệ Hồng Cam Thịnh Vượng là kệ hoa chúc mừng cao khoảng 1m6, cắm hồng cam, cúc mẫu đơn và bảng gỗ tên riêng trên chân gỗ, kèm bảng chúc mừng in tên riêng.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Kệ Hồng Cam Thịnh Vượng là kệ hoa chúc mừng cao khoảng 1m6, cắm hồng cam, cúc mẫu đơn và bảng gỗ tên riêng, kèm băng rôn in tên người gửi.",
+    "Mẫu hoa tông cam, phù hợp làm quà khai trương, chúc mừng."
    ],
+   "maSP": "HH0030",
    "chamSoc": [
     "Kệ hoa được cắm trên mút giữ nước, tưới thêm 200ml nước vào mút mỗi sáng.",
     "Đặt nơi có mái che, tránh nắng gắt buổi trưa để hoa tươi 4 – 5 ngày."
@@ -1159,10 +1159,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao 1m6 – 1m8 (gồm chân kệ)",
    "moTa": [
-    "Kệ An Khang Trắng là kệ hoa chúc mừng cao khoảng 1m6, cắm hồng kem, lá chuối cảnh và cẩm chướng trắng trên chân gỗ, kèm bảng chúc mừng in tên riêng.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Kệ An Khang Trắng là kệ hoa chúc mừng cao khoảng 1m6, cắm hồng kem, lá chuối cảnh và cẩm chướng trắng, kèm băng rôn in tên người gửi.",
+    "Mẫu hoa tông trắng, phù hợp làm quà khai trương."
    ],
+   "maSP": "HH0031",
    "chamSoc": [
     "Kệ hoa được cắm trên mút giữ nước, tưới thêm 200ml nước vào mút mỗi sáng.",
     "Đặt nơi có mái che, tránh nắng gắt buổi trưa để hoa tươi 4 – 5 ngày."
@@ -1193,10 +1193,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao 1m6 – 1m8 (gồm chân kệ)",
    "moTa": [
-    "Kệ Đại Cát là kệ hoa chúc mừng cao khoảng 1m6, cắm cẩm tú cầu xanh, cẩm chướng hồng và lá chuối cảnh trên chân gỗ, kèm bảng chúc mừng in tên riêng.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Kệ Đại Cát là kệ hoa chúc mừng cao khoảng 1m6, cắm cẩm tú cầu xanh, cẩm chướng hồng và lá chuối cảnh, kèm băng rôn in tên người gửi.",
+    "Mẫu hoa tông nhiều màu, phù hợp làm quà khai trương."
    ],
+   "maSP": "HH0032",
    "chamSoc": [
     "Kệ hoa được cắm trên mút giữ nước, tưới thêm 200ml nước vào mút mỗi sáng.",
     "Đặt nơi có mái che, tránh nắng gắt buổi trưa để hoa tươi 4 – 5 ngày."
@@ -1227,10 +1227,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao 1m6 – 1m8 (gồm chân kệ)",
    "moTa": [
-    "Kệ Hồng Đỏ Khai Vận là kệ hoa chúc mừng cao khoảng 1m6, cắm hồng đỏ, lá monstera và nơ giấy đỏ đô trên chân gỗ, kèm bảng chúc mừng in tên riêng.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Kệ Hồng Đỏ Khai Vận là kệ hoa chúc mừng cao khoảng 1m6, cắm hồng đỏ, lá monstera và nơ giấy đỏ đô, kèm băng rôn in tên người gửi.",
+    "Mẫu hoa tông đỏ, phù hợp làm quà khai trương, chúc mừng."
    ],
+   "maSP": "HH0033",
    "chamSoc": [
     "Kệ hoa được cắm trên mút giữ nước, tưới thêm 200ml nước vào mút mỗi sáng.",
     "Đặt nơi có mái che, tránh nắng gắt buổi trưa để hoa tươi 4 – 5 ngày."
@@ -1261,10 +1261,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao 1m6 – 1m8 (gồm chân kệ)",
    "moTa": [
-    "Kệ Vạn Sự Như Ý là kệ hoa chúc mừng cao khoảng 1m6, cắm hồng đỏ, đồng tiền hồng và nơ xòe đỏ đô trên chân gỗ, kèm bảng chúc mừng in tên riêng.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Kệ Vạn Sự Như Ý là kệ hoa chúc mừng cao khoảng 1m6, cắm hồng đỏ, đồng tiền hồng và nơ xòe đỏ đô, kèm băng rôn in tên người gửi.",
+    "Mẫu hoa tông đỏ, phù hợp làm quà khai trương, chúc mừng."
    ],
+   "maSP": "HH0034",
    "chamSoc": [
     "Kệ hoa được cắm trên mút giữ nước, tưới thêm 200ml nước vào mút mỗi sáng.",
     "Đặt nơi có mái che, tránh nắng gắt buổi trưa để hoa tươi 4 – 5 ngày."
@@ -1295,10 +1295,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 50cm, giỏ đường kính 25cm",
    "moTa": [
-    "Giỏ Berry Orchid cắm trong giỏ mây đan tay, kiểu vườn xổ tự nhiên với lan hồ điệp hồng, cẩm chướng và đồng tiền đỏ.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Giỏ Berry Orchid được cắm trong giỏ mây đan với lan hồ điệp hồng, cẩm chướng và đồng tiền đỏ.",
+    "Mẫu hoa tông hồng, phù hợp làm quà sinh nhật, chúc mừng."
    ],
+   "maSP": "HH0035",
    "chamSoc": [
     "Mỗi ngày rót khoảng 150ml nước vào mút ở giữa giỏ.",
     "Để giỏ nơi thoáng mát, tránh gió điều hòa thổi thẳng."
@@ -1329,10 +1329,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 50cm, giỏ đường kính 25cm",
    "moTa": [
-    "Giỏ Violet Mây cắm trong giỏ mây đan tay, kiểu vườn xổ tự nhiên với lan hồ điệp tím, hoa môn và lá bạc.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Giỏ Violet Mây được cắm trong giỏ mây đan với lan hồ điệp tím, hoa môn và lá bạc.",
+    "Mẫu hoa tông tím, phù hợp làm quà chúc mừng, cảm ơn."
    ],
+   "maSP": "HH0036",
    "chamSoc": [
     "Mỗi ngày rót khoảng 150ml nước vào mút ở giữa giỏ.",
     "Để giỏ nơi thoáng mát, tránh gió điều hòa thổi thẳng."
@@ -1363,10 +1363,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 50cm, giỏ đường kính 25cm",
    "moTa": [
-    "Giỏ Nắng Vàng cắm trong giỏ mây đan tay, kiểu vườn xổ tự nhiên với đồng tiền vàng, lan vũ nữ và hoa môn xanh.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Giỏ Nắng Vàng được cắm trong giỏ mây đan với đồng tiền vàng, lan vũ nữ và hoa môn xanh.",
+    "Mẫu hoa tông vàng, phù hợp làm quà tốt nghiệp, chúc mừng."
    ],
+   "maSP": "HH0037",
    "chamSoc": [
     "Mỗi ngày rót khoảng 150ml nước vào mút ở giữa giỏ.",
     "Để giỏ nơi thoáng mát, tránh gió điều hòa thổi thẳng."
@@ -1397,10 +1397,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 50cm, giỏ đường kính 25cm",
    "moTa": [
-    "Giỏ Đồng Nội cắm trong giỏ mây đan tay, kiểu vườn xổ tự nhiên với lan vũ nữ, cúc họa mi và phi yến tím.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Giỏ Đồng Nội được cắm trong giỏ mây đan với lan vũ nữ, cúc họa mi và phi yến tím.",
+    "Mẫu hoa tông nhiều màu, phù hợp làm quà sinh nhật, cảm ơn."
    ],
+   "maSP": "HH0038",
    "chamSoc": [
     "Mỗi ngày rót khoảng 150ml nước vào mút ở giữa giỏ.",
     "Để giỏ nơi thoáng mát, tránh gió điều hòa thổi thẳng."
@@ -1431,10 +1431,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 50cm, giỏ đường kính 25cm",
    "moTa": [
-    "Giỏ Hồng Phấn cắm trong giỏ mây đan tay, kiểu vườn xổ tự nhiên với cẩm tú cầu hồng, cúc tana và hồng phấn.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Giỏ Hồng Phấn được cắm trong giỏ mây đan với cẩm tú cầu hồng, cúc tana và hồng phấn.",
+    "Mẫu hoa tông hồng, phù hợp làm quà sinh nhật, kỷ niệm."
    ],
+   "maSP": "HH0039",
    "chamSoc": [
     "Mỗi ngày rót khoảng 150ml nước vào mút ở giữa giỏ.",
     "Để giỏ nơi thoáng mát, tránh gió điều hòa thổi thẳng."
@@ -1465,10 +1465,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 50cm, giỏ đường kính 25cm",
    "moTa": [
-    "Giỏ Ruby cắm trong giỏ mây đan tay, kiểu vườn xổ tự nhiên với hồng đỏ, lá nhuộm đỏ và thược dược.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Giỏ Ruby được cắm trong giỏ mây đan với hồng đỏ, lá nhuộm đỏ và thược dược.",
+    "Mẫu hoa tông đỏ, phù hợp làm quà chúc mừng, tình yêu."
    ],
+   "maSP": "HH0040",
    "chamSoc": [
     "Mỗi ngày rót khoảng 150ml nước vào mút ở giữa giỏ.",
     "Để giỏ nơi thoáng mát, tránh gió điều hòa thổi thẳng."
@@ -1499,10 +1499,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 50cm, giỏ đường kính 25cm",
    "moTa": [
-    "Giỏ Lửa Hạ cắm trong giỏ mây đan tay, kiểu vườn xổ tự nhiên với hoa môn đỏ, hồng đỏ và cẩm chướng.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Giỏ Lửa Hạ được cắm trong giỏ mây đan với hoa môn đỏ, hồng đỏ và cẩm chướng.",
+    "Mẫu hoa tông đỏ, phù hợp làm quà chúc mừng, sinh nhật."
    ],
+   "maSP": "HH0041",
    "chamSoc": [
     "Mỗi ngày rót khoảng 150ml nước vào mút ở giữa giỏ.",
     "Để giỏ nơi thoáng mát, tránh gió điều hòa thổi thẳng."
@@ -1533,10 +1533,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 50cm, giỏ đường kính 25cm",
    "moTa": [
-    "Giỏ Mẫu Đơn Hồng cắm trong giỏ mây đan tay, kiểu vườn xổ tự nhiên với cẩm tú cầu hồng, mẫu đơn và mao lương.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Giỏ Mẫu Đơn Hồng được cắm trong giỏ mây đan với cẩm tú cầu hồng, mẫu đơn và mao lương.",
+    "Mẫu hoa tông hồng, phù hợp làm quà sinh nhật, kỷ niệm."
    ],
+   "maSP": "HH0042",
    "chamSoc": [
     "Mỗi ngày rót khoảng 150ml nước vào mút ở giữa giỏ.",
     "Để giỏ nơi thoáng mát, tránh gió điều hòa thổi thẳng."
@@ -1567,10 +1567,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 50cm, giỏ đường kính 25cm",
    "moTa": [
-    "Giỏ Khu Vườn Hồng cắm trong giỏ mây đan tay, kiểu vườn xổ tự nhiên với lan hồ điệp, cẩm tú cầu hồng và hoa mõm sói.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Giỏ Khu Vườn Hồng được cắm trong giỏ mây đan với lan hồ điệp, cẩm tú cầu hồng và hoa mõm sói.",
+    "Mẫu hoa tông hồng, phù hợp làm quà sinh nhật, cảm ơn."
    ],
+   "maSP": "HH0043",
    "chamSoc": [
     "Mỗi ngày rót khoảng 150ml nước vào mút ở giữa giỏ.",
     "Để giỏ nơi thoáng mát, tránh gió điều hòa thổi thẳng."
@@ -1601,10 +1601,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 50cm, giỏ đường kính 25cm",
    "moTa": [
-    "Giỏ Mây Trắng cắm trong giỏ mây đan tay, kiểu vườn xổ tự nhiên với lan hồ điệp trắng, tulip và cúc mẫu đơn.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Giỏ Mây Trắng được cắm trong giỏ mây đan với lan hồ điệp trắng, tulip và cúc mẫu đơn.",
+    "Mẫu hoa tông trắng, phù hợp làm quà chúc mừng, cảm ơn."
    ],
+   "maSP": "HH0044",
    "chamSoc": [
     "Mỗi ngày rót khoảng 150ml nước vào mút ở giữa giỏ.",
     "Để giỏ nơi thoáng mát, tránh gió điều hòa thổi thẳng."
@@ -1635,10 +1635,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 60 – 70cm (gồm bình)",
    "moTa": [
-    "Bình Sunset Garden cắm theo lối ikebana hiện đại với đồng tiền cam, cẩm tú cầu xanh và cúc họa mi, đường nét thoáng để từng cành được nhìn rõ.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Bình Sunset Garden được cắm sẵn trong bình gốm với đồng tiền cam, cẩm tú cầu xanh và cúc họa mi, khách nhận về chỉ cần châm thêm nước.",
+    "Mẫu hoa tông cam, phù hợp làm quà chúc mừng, sinh nhật."
    ],
+   "maSP": "HH0045",
    "chamSoc": [
     "Thay nước trong bình 1 – 2 ngày một lần, cắt lại gốc khi thay nước.",
     "Bình gốm/kim loại được tặng kèm, có thể dùng lại sau khi hoa tàn."
@@ -1669,10 +1669,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 60 – 70cm (gồm bình)",
    "moTa": [
-    "Bình Scarlet Ikebana cắm theo lối ikebana hiện đại với lan hồ điệp đỏ, cành liễu uốn và lá bạc, đường nét thoáng để từng cành được nhìn rõ.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Bình Scarlet Ikebana được cắm sẵn trong bình gốm với lan hồ điệp đỏ, cành liễu uốn và lá bạc, khách nhận về chỉ cần châm thêm nước.",
+    "Mẫu hoa tông đỏ, phù hợp làm quà kỷ niệm, chúc mừng."
    ],
+   "maSP": "HH0046",
    "chamSoc": [
     "Thay nước trong bình 1 – 2 ngày một lần, cắt lại gốc khi thay nước.",
     "Bình gốm/kim loại được tặng kèm, có thể dùng lại sau khi hoa tàn."
@@ -1702,10 +1702,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 60 – 70cm (gồm bình)",
    "moTa": [
-    "Bình Rừng Đêm cắm theo lối ikebana hiện đại với hoa môn đen, hồng cam và lá nhiệt đới, đường nét thoáng để từng cành được nhìn rõ.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Bình Rừng Đêm được cắm sẵn trong bình gốm với hoa môn đen, hồng cam và lá nhiệt đới, khách nhận về chỉ cần châm thêm nước.",
+    "Mẫu hoa tông nhiều màu, phù hợp làm quà chúc mừng."
    ],
+   "maSP": "HH0047",
    "chamSoc": [
     "Thay nước trong bình 1 – 2 ngày một lần, cắt lại gốc khi thay nước.",
     "Bình gốm/kim loại được tặng kèm, có thể dùng lại sau khi hoa tàn."
@@ -1736,10 +1736,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 60 – 70cm (gồm bình)",
    "moTa": [
-    "Bình Blue Driftwood cắm theo lối ikebana hiện đại với cẩm tú cầu xanh, cành khô tạo dáng và cúc pingpong, đường nét thoáng để từng cành được nhìn rõ.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Bình Blue Driftwood được cắm sẵn trong bình gốm với cẩm tú cầu xanh, cành khô tạo dáng và cúc pingpong, khách nhận về chỉ cần châm thêm nước.",
+    "Mẫu hoa tông xanh, phù hợp làm quà cảm ơn, chúc mừng."
    ],
+   "maSP": "HH0048",
    "chamSoc": [
     "Thay nước trong bình 1 – 2 ngày một lần, cắt lại gốc khi thay nước.",
     "Bình gốm/kim loại được tặng kèm, có thể dùng lại sau khi hoa tàn."
@@ -1770,10 +1770,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 60 – 70cm (gồm bình)",
    "moTa": [
-    "Bình Cam Ikebana cắm theo lối ikebana hiện đại với đồng tiền cam, lan vũ nữ và lá bạc, đường nét thoáng để từng cành được nhìn rõ.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Bình Cam Ikebana được cắm sẵn trong bình gốm với đồng tiền cam, lan vũ nữ và lá bạc, khách nhận về chỉ cần châm thêm nước.",
+    "Mẫu hoa tông cam, phù hợp làm quà chúc mừng, tốt nghiệp."
    ],
+   "maSP": "HH0049",
    "chamSoc": [
     "Thay nước trong bình 1 – 2 ngày một lần, cắt lại gốc khi thay nước.",
     "Bình gốm/kim loại được tặng kèm, có thể dùng lại sau khi hoa tàn."
@@ -1803,10 +1803,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 60 – 70cm (gồm bình)",
    "moTa": [
-    "Bình Vũ Nữ cắm theo lối ikebana hiện đại với lan vũ nữ vàng, hoa môn vàng và cẩm tú cầu tím, đường nét thoáng để từng cành được nhìn rõ.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Bình Vũ Nữ được cắm sẵn trong bình gốm với lan vũ nữ vàng, hoa môn vàng và cẩm tú cầu tím, khách nhận về chỉ cần châm thêm nước.",
+    "Mẫu hoa tông vàng, phù hợp làm quà chúc mừng."
    ],
+   "maSP": "HH0050",
    "chamSoc": [
     "Thay nước trong bình 1 – 2 ngày một lần, cắt lại gốc khi thay nước.",
     "Bình gốm/kim loại được tặng kèm, có thể dùng lại sau khi hoa tàn."
@@ -1837,10 +1837,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 60 – 70cm (gồm bình)",
    "moTa": [
-    "Bình Red Velvet cắm theo lối ikebana hiện đại với đồng tiền đỏ, hoa môn đỏ và hồng đỏ, đường nét thoáng để từng cành được nhìn rõ.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Bình Red Velvet được cắm sẵn trong bình gốm với đồng tiền đỏ, hoa môn đỏ và hồng đỏ, khách nhận về chỉ cần châm thêm nước.",
+    "Mẫu hoa tông đỏ, phù hợp làm quà kỷ niệm, tình yêu."
    ],
+   "maSP": "HH0051",
    "chamSoc": [
     "Thay nước trong bình 1 – 2 ngày một lần, cắt lại gốc khi thay nước.",
     "Bình gốm/kim loại được tặng kèm, có thể dùng lại sau khi hoa tàn."
@@ -1870,10 +1870,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 60 – 70cm (gồm bình)",
    "moTa": [
-    "Bình Tím Thủy Chung cắm theo lối ikebana hiện đại với lan hồ điệp tím, cẩm tú cầu tím và hoa môn, đường nét thoáng để từng cành được nhìn rõ.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Bình Tím Thủy Chung được cắm sẵn trong bình gốm với lan hồ điệp tím, cẩm tú cầu tím và hoa môn, khách nhận về chỉ cần châm thêm nước.",
+    "Mẫu hoa tông tím, phù hợp làm quà kỷ niệm."
    ],
+   "maSP": "HH0052",
    "chamSoc": [
     "Thay nước trong bình 1 – 2 ngày một lần, cắt lại gốc khi thay nước.",
     "Bình gốm/kim loại được tặng kèm, có thể dùng lại sau khi hoa tàn."
@@ -1904,10 +1904,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 60 – 70cm (gồm bình)",
    "moTa": [
-    "Bình Hồng Nhiệt Đới cắm theo lối ikebana hiện đại với lan hồ điệp hồng, lá chuối cảnh và cẩm chướng, đường nét thoáng để từng cành được nhìn rõ.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Bình Hồng Nhiệt Đới được cắm sẵn trong bình gốm với lan hồ điệp hồng, lá chuối cảnh và cẩm chướng, khách nhận về chỉ cần châm thêm nước.",
+    "Mẫu hoa tông hồng, phù hợp làm quà chúc mừng, cảm ơn."
    ],
+   "maSP": "HH0053",
    "chamSoc": [
     "Thay nước trong bình 1 – 2 ngày một lần, cắt lại gốc khi thay nước.",
     "Bình gốm/kim loại được tặng kèm, có thể dùng lại sau khi hoa tàn."
@@ -1938,10 +1938,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 60 – 70cm (gồm bình)",
    "moTa": [
-    "Bình Trái Tim Đỏ cắm theo lối ikebana hiện đại với hồng đỏ, lan hồ điệp tím và cúc pingpong, đường nét thoáng để từng cành được nhìn rõ.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Bình Trái Tim Đỏ được cắm sẵn trong bình gốm với hồng đỏ, lan hồ điệp tím và cúc pingpong, khách nhận về chỉ cần châm thêm nước.",
+    "Mẫu hoa tông đỏ, phù hợp làm quà tình yêu, kỷ niệm."
    ],
+   "maSP": "HH0054",
    "chamSoc": [
     "Thay nước trong bình 1 – 2 ngày một lần, cắt lại gốc khi thay nước.",
     "Bình gốm/kim loại được tặng kèm, có thể dùng lại sau khi hoa tàn."
@@ -1972,10 +1972,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 60 – 70cm (gồm bình)",
    "moTa": [
-    "Bình Đỏ Hoàng Gia cắm theo lối ikebana hiện đại với hồng đỏ, lan hồ điệp và cúc mẫu đơn tím, đường nét thoáng để từng cành được nhìn rõ.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Bình Đỏ Hoàng Gia được cắm sẵn trong bình gốm với hồng đỏ, lan hồ điệp và cúc mẫu đơn tím, khách nhận về chỉ cần châm thêm nước.",
+    "Mẫu hoa tông đỏ, phù hợp làm quà chúc mừng, kỷ niệm."
    ],
+   "maSP": "HH0055",
    "chamSoc": [
     "Thay nước trong bình 1 – 2 ngày một lần, cắt lại gốc khi thay nước.",
     "Bình gốm/kim loại được tặng kèm, có thể dùng lại sau khi hoa tàn."
@@ -2005,10 +2005,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 60 – 70cm (gồm bình)",
    "moTa": [
-    "Bình Lửa Cam cắm theo lối ikebana hiện đại với đồng tiền đỏ, hồng cam và hoa môn, đường nét thoáng để từng cành được nhìn rõ.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Bình Lửa Cam được cắm sẵn trong bình gốm với đồng tiền đỏ, hồng cam và hoa môn, khách nhận về chỉ cần châm thêm nước.",
+    "Mẫu hoa tông cam, phù hợp làm quà chúc mừng."
    ],
+   "maSP": "HH0056",
    "chamSoc": [
     "Thay nước trong bình 1 – 2 ngày một lần, cắt lại gốc khi thay nước.",
     "Bình gốm/kim loại được tặng kèm, có thể dùng lại sau khi hoa tàn."
@@ -2039,10 +2039,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 60 – 70cm (gồm bình)",
    "moTa": [
-    "Bình Hoàng Hôn cắm theo lối ikebana hiện đại với đồng tiền cam, lan hồ điệp và cẩm tú cầu tím, đường nét thoáng để từng cành được nhìn rõ.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Bình Hoàng Hôn được cắm sẵn trong bình gốm với đồng tiền cam, lan hồ điệp và cẩm tú cầu tím, khách nhận về chỉ cần châm thêm nước.",
+    "Mẫu hoa tông cam, phù hợp làm quà sinh nhật, chúc mừng."
    ],
+   "maSP": "HH0057",
    "chamSoc": [
     "Thay nước trong bình 1 – 2 ngày một lần, cắt lại gốc khi thay nước.",
     "Bình gốm/kim loại được tặng kèm, có thể dùng lại sau khi hoa tàn."
@@ -2072,10 +2072,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 60 – 70cm (gồm bình)",
    "moTa": [
-    "Bình Đêm Hè cắm theo lối ikebana hiện đại với lan vũ nữ cam, cúc tím và cẩm tú cầu, đường nét thoáng để từng cành được nhìn rõ.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Bình Đêm Hè được cắm sẵn trong bình gốm với lan vũ nữ cam, cúc tím và cẩm tú cầu, khách nhận về chỉ cần châm thêm nước.",
+    "Mẫu hoa tông nhiều màu, phù hợp làm quà cảm ơn."
    ],
+   "maSP": "HH0058",
    "chamSoc": [
     "Thay nước trong bình 1 – 2 ngày một lần, cắt lại gốc khi thay nước.",
     "Bình gốm/kim loại được tặng kèm, có thể dùng lại sau khi hoa tàn."
@@ -2105,10 +2105,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 60 – 70cm (gồm bình)",
    "moTa": [
-    "Bình Tricolor cắm theo lối ikebana hiện đại với hồng đỏ, lan hồ điệp tím và cẩm tú cầu xanh, đường nét thoáng để từng cành được nhìn rõ.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Bình Tricolor được cắm sẵn trong bình gốm với hồng đỏ, lan hồ điệp tím và cẩm tú cầu xanh, khách nhận về chỉ cần châm thêm nước.",
+    "Mẫu hoa tông nhiều màu, phù hợp làm quà chúc mừng."
    ],
+   "maSP": "HH0059",
    "chamSoc": [
     "Thay nước trong bình 1 – 2 ngày một lần, cắt lại gốc khi thay nước.",
     "Bình gốm/kim loại được tặng kèm, có thể dùng lại sau khi hoa tàn."
@@ -2138,10 +2138,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 60 – 70cm (gồm bình)",
    "moTa": [
-    "Bình Noir Rouge cắm theo lối ikebana hiện đại với hồng đỏ, cúc nhuộm đen và lá bạc, đường nét thoáng để từng cành được nhìn rõ.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Bình Noir Rouge được cắm sẵn trong bình gốm với hồng đỏ, cúc nhuộm đen và lá bạc, khách nhận về chỉ cần châm thêm nước.",
+    "Mẫu hoa tông đỏ, phù hợp làm quà kỷ niệm."
    ],
+   "maSP": "HH0060",
    "chamSoc": [
     "Thay nước trong bình 1 – 2 ngày một lần, cắt lại gốc khi thay nước.",
     "Bình gốm/kim loại được tặng kèm, có thể dùng lại sau khi hoa tàn."
@@ -2172,10 +2172,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 40cm, hộp đường kính 20cm",
    "moTa": [
-    "Hộp Midnight Bloom cắm trên mút giữ nước trong hộp, xếp dày và gọn với cẩm tú cầu xanh, hồng trắng và hướng dương, mở nắp là có thể đặt bàn.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Hộp Midnight Bloom được cắm trên mút xốp giữ nước trong hộp giấy cứng với cẩm tú cầu xanh, hồng trắng và hướng dương.",
+    "Mẫu hoa tông xanh, phù hợp làm quà sinh nhật, chúc mừng."
    ],
+   "maSP": "HH0061",
    "chamSoc": [
     "Mỗi ngày tưới khoảng 100ml nước vào mút, tránh để nước tràn ra hộp.",
     "Đặt nơi thoáng, hoa giữ đẹp 4 – 6 ngày."
@@ -2206,10 +2206,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 40cm, hộp đường kính 20cm",
    "moTa": [
-    "Hộp Pink Velvet cắm trên mút giữ nước trong hộp, xếp dày và gọn với hồng phấn, hoa môn bạc và đồng tiền hồng, mở nắp là có thể đặt bàn.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Hộp Pink Velvet được cắm trên mút xốp giữ nước trong hộp giấy cứng với hồng phấn, hoa môn bạc và đồng tiền hồng.",
+    "Mẫu hoa tông hồng, phù hợp làm quà sinh nhật, tình yêu."
    ],
+   "maSP": "HH0062",
    "chamSoc": [
     "Mỗi ngày tưới khoảng 100ml nước vào mút, tránh để nước tràn ra hộp.",
     "Đặt nơi thoáng, hoa giữ đẹp 4 – 6 ngày."
@@ -2240,10 +2240,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 40cm, hộp đường kính 20cm",
    "moTa": [
-    "Hộp Ruby Ribbon cắm trên mút giữ nước trong hộp, xếp dày và gọn với hồng đỏ đô, hồng cam và lan hồ điệp, mở nắp là có thể đặt bàn.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Hộp Ruby Ribbon được cắm trên mút xốp giữ nước trong hộp giấy cứng với hồng đỏ đô, hồng cam và lan hồ điệp.",
+    "Mẫu hoa tông đỏ, phù hợp làm quà kỷ niệm, tình yêu."
    ],
+   "maSP": "HH0063",
    "chamSoc": [
     "Mỗi ngày tưới khoảng 100ml nước vào mút, tránh để nước tràn ra hộp.",
     "Đặt nơi thoáng, hoa giữ đẹp 4 – 6 ngày."
@@ -2274,10 +2274,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 40cm, hộp đường kính 20cm",
    "moTa": [
-    "Hộp Spring Mint cắm trên mút giữ nước trong hộp, xếp dày và gọn với lan vũ nữ, cúc họa mi và tulip vàng, mở nắp là có thể đặt bàn.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Hộp Spring Mint được cắm trên mút xốp giữ nước trong hộp giấy cứng với lan vũ nữ, cúc họa mi và tulip vàng.",
+    "Mẫu hoa tông vàng, phù hợp làm quà tốt nghiệp, cảm ơn."
    ],
+   "maSP": "HH0064",
    "chamSoc": [
     "Mỗi ngày tưới khoảng 100ml nước vào mút, tránh để nước tràn ra hộp.",
     "Đặt nơi thoáng, hoa giữ đẹp 4 – 6 ngày."
@@ -2308,10 +2308,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 40cm, hộp đường kính 20cm",
    "moTa": [
-    "Hộp Ocean Breeze cắm trên mút giữ nước trong hộp, xếp dày và gọn với cẩm tú cầu xanh, lan hồ điệp tím và cúc họa mi, mở nắp là có thể đặt bàn.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Hộp Ocean Breeze được cắm trên mút xốp giữ nước trong hộp giấy cứng với cẩm tú cầu xanh, lan hồ điệp tím và cúc họa mi.",
+    "Mẫu hoa tông xanh, phù hợp làm quà sinh nhật, cảm ơn."
    ],
+   "maSP": "HH0065",
    "chamSoc": [
     "Mỗi ngày tưới khoảng 100ml nước vào mút, tránh để nước tràn ra hộp.",
     "Đặt nơi thoáng, hoa giữ đẹp 4 – 6 ngày."
@@ -2342,10 +2342,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 40cm, hộp đường kính 20cm",
    "moTa": [
-    "Hộp Hồng Phấn cắm trên mút giữ nước trong hộp, xếp dày và gọn với cẩm tú cầu hồng, hồng phấn và đồng tiền, mở nắp là có thể đặt bàn.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Hộp Hồng Phấn được cắm trên mút xốp giữ nước trong hộp giấy cứng với cẩm tú cầu hồng, hồng phấn và đồng tiền.",
+    "Mẫu hoa tông hồng, phù hợp làm quà sinh nhật, kỷ niệm."
    ],
+   "maSP": "HH0066",
    "chamSoc": [
     "Mỗi ngày tưới khoảng 100ml nước vào mút, tránh để nước tràn ra hộp.",
     "Đặt nơi thoáng, hoa giữ đẹp 4 – 6 ngày."
@@ -2376,10 +2376,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 40cm, hộp đường kính 20cm",
    "moTa": [
-    "Hộp Gỗ Hồng Đỏ cắm trên mút giữ nước trong hộp, xếp dày và gọn với hồng đỏ, cẩm chướng và hộp vỏ cây, mở nắp là có thể đặt bàn.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Hộp Gỗ Hồng Đỏ được cắm trên mút xốp giữ nước trong hộp giấy cứng với hồng đỏ, cẩm chướng và hộp vỏ cây.",
+    "Mẫu hoa tông đỏ, phù hợp làm quà chúc mừng, kỷ niệm."
    ],
+   "maSP": "HH0067",
    "chamSoc": [
     "Mỗi ngày tưới khoảng 100ml nước vào mút, tránh để nước tràn ra hộp.",
     "Đặt nơi thoáng, hoa giữ đẹp 4 – 6 ngày."
@@ -2410,10 +2410,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 40cm, hộp đường kính 20cm",
    "moTa": [
-    "Hộp Love Letter cắm trên mút giữ nước trong hộp, xếp dày và gọn với hồng đỏ Ecuador, lan hồ điệp tím và thược dược, mở nắp là có thể đặt bàn.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Hộp Love Letter được cắm trên mút xốp giữ nước trong hộp giấy cứng với hồng đỏ Ecuador, lan hồ điệp tím và thược dược.",
+    "Mẫu hoa tông đỏ, phù hợp làm quà tình yêu, kỷ niệm."
    ],
+   "maSP": "HH0068",
    "chamSoc": [
     "Mỗi ngày tưới khoảng 100ml nước vào mút, tránh để nước tràn ra hộp.",
     "Đặt nơi thoáng, hoa giữ đẹp 4 – 6 ngày."
@@ -2443,10 +2443,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 40cm, hộp đường kính 20cm",
    "moTa": [
-    "Hộp Khu Vườn Gỗ cắm trên mút giữ nước trong hộp, xếp dày và gọn với cẩm tú cầu xanh, cẩm chướng hồng và hộp vỏ cây, mở nắp là có thể đặt bàn.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Hộp Khu Vườn Gỗ được cắm trên mút xốp giữ nước trong hộp giấy cứng với cẩm tú cầu xanh, cẩm chướng hồng và hộp vỏ cây.",
+    "Mẫu hoa tông nhiều màu, phù hợp làm quà chúc mừng."
    ],
+   "maSP": "HH0069",
    "chamSoc": [
     "Mỗi ngày tưới khoảng 100ml nước vào mút, tránh để nước tràn ra hộp.",
     "Đặt nơi thoáng, hoa giữ đẹp 4 – 6 ngày."
@@ -2477,10 +2477,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 40cm, hộp đường kính 20cm",
    "moTa": [
-    "Hộp Rouge Royal cắm trên mút giữ nước trong hộp, xếp dày và gọn với hồng đỏ, cẩm tú cầu hồng và hồng phấn, mở nắp là có thể đặt bàn.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Hộp Rouge Royal được cắm trên mút xốp giữ nước trong hộp giấy cứng với hồng đỏ, cẩm tú cầu hồng và hồng phấn.",
+    "Mẫu hoa tông đỏ, phù hợp làm quà tình yêu, sinh nhật."
    ],
+   "maSP": "HH0070",
    "chamSoc": [
     "Mỗi ngày tưới khoảng 100ml nước vào mút, tránh để nước tràn ra hộp.",
     "Đặt nơi thoáng, hoa giữ đẹp 4 – 6 ngày."
@@ -2511,10 +2511,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 40cm, hộp đường kính 20cm",
    "moTa": [
-    "Hộp Hồng Phúc cắm trên mút giữ nước trong hộp, xếp dày và gọn với hồng sen, đồng tiền đỏ và cẩm chướng, mở nắp là có thể đặt bàn.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Hộp Hồng Phúc được cắm trên mút xốp giữ nước trong hộp giấy cứng với hồng sen, đồng tiền đỏ và cẩm chướng.",
+    "Mẫu hoa tông hồng, phù hợp làm quà sinh nhật, chúc mừng."
    ],
+   "maSP": "HH0071",
    "chamSoc": [
     "Mỗi ngày tưới khoảng 100ml nước vào mút, tránh để nước tràn ra hộp.",
     "Đặt nơi thoáng, hoa giữ đẹp 4 – 6 ngày."
@@ -2545,10 +2545,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 40cm, hộp đường kính 20cm",
    "moTa": [
-    "Hộp Violet Kiss cắm trên mút giữ nước trong hộp, xếp dày và gọn với cẩm chướng tím, đồng tiền đỏ và hồng tím, mở nắp là có thể đặt bàn.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Hộp Violet Kiss được cắm trên mút xốp giữ nước trong hộp giấy cứng với cẩm chướng tím, đồng tiền đỏ và hồng tím.",
+    "Mẫu hoa tông tím, phù hợp làm quà tình yêu, cảm ơn."
    ],
+   "maSP": "HH0072",
    "chamSoc": [
     "Mỗi ngày tưới khoảng 100ml nước vào mút, tránh để nước tràn ra hộp.",
     "Đặt nơi thoáng, hoa giữ đẹp 4 – 6 ngày."
@@ -2579,10 +2579,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 40cm, hộp đường kính 20cm",
    "moTa": [
-    "Hộp Pastel Grande cắm trên mút giữ nước trong hộp, xếp dày và gọn với hồng pastel, baby trắng và cẩm chướng, mở nắp là có thể đặt bàn.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Hộp Pastel Grande được cắm trên mút xốp giữ nước trong hộp giấy cứng với hồng pastel, baby trắng và cẩm chướng.",
+    "Mẫu hoa tông hồng, phù hợp làm quà chúc mừng, kỷ niệm."
    ],
+   "maSP": "HH0073",
    "chamSoc": [
     "Mỗi ngày tưới khoảng 100ml nước vào mút, tránh để nước tràn ra hộp.",
     "Đặt nơi thoáng, hoa giữ đẹp 4 – 6 ngày."
@@ -2613,10 +2613,10 @@ window.HH = {
    ],
    "kichThuoc": "Cao khoảng 40cm, hộp đường kính 20cm",
    "moTa": [
-    "Hộp Berry Love cắm trên mút giữ nước trong hộp, xếp dày và gọn với đồng tiền đỏ, cẩm chướng hồng và hồng tím, mở nắp là có thể đặt bàn.",
-    "Hoa được chọn từ phiên chợ sáng nay, cắm ngay tại tiệm và chụp ảnh gửi bạn xem trước khi giao.",
-    "Mẫu thực tế có thể thay đổi nhẹ theo mùa hoa nhưng giữ nguyên tông màu, phom dáng và số lượng hoa chính."
+    "Hộp Berry Love được cắm trên mút xốp giữ nước trong hộp giấy cứng với đồng tiền đỏ, cẩm chướng hồng và hồng tím.",
+    "Mẫu hoa tông đỏ, phù hợp làm quà tình yêu, sinh nhật."
    ],
+   "maSP": "HH0074",
    "chamSoc": [
     "Mỗi ngày tưới khoảng 100ml nước vào mút, tránh để nước tràn ra hộp.",
     "Đặt nơi thoáng, hoa giữ đẹp 4 – 6 ngày."

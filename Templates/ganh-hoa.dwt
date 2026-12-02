@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- TemplateBeginEditable name="doctitle" -->
+<title>Gánh Hoa</title>
+<meta name="description" content="Gánh Hoa – tiệm hoa tươi ở Hà Nội: bó hoa, hoa cưới, kệ hoa khai trương, giỏ hoa, bình hoa, hộp hoa. Giao nội thành trong 2 giờ.">
+<!-- TemplateEndEditable -->
+<meta name="theme-color" content="#1d3aa8">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Be+Vietnam+Pro:wght@400;600;700&family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="icon" href="../assets/img/favicon.png">
+<!-- TemplateBeginEditable name="head" --><!-- TemplateEndEditable -->
+</head>
+<body>
+<div class="top"><div class="wrap"><span>Giao hoa nội thành Hà Nội trong 2 giờ · đặt trước 18:00 giao ngay trong ngày</span><span>Hotline / Zalo: <a href="tel:0987123456">0987 123 456</a></span></div></div>
+<header class="hd"><div class="wrap hd__in">
+  <a class="hd__logo" href="../index.html"><img src="../assets/img/logo-ganh-hoa.png" alt="Gánh Hoa – hoa tươi giao tận tay ở Hà Nội" width="211" height="52"></a>
+  <nav class="nav" aria-label="Danh mục hoa"><a href="../bo-hoa.html">Bó hoa</a><a href="../hoa-cuoi.html">Hoa cưới</a><a href="../hoa-khai-truong.html">Khai trương</a><a href="../gio-hoa.html">Giỏ hoa</a><a href="../binh-hoa.html">Bình hoa</a><a href="../hop-hoa.html">Hộp hoa</a></nav>
+  <form class="hd__search" action="../tim-kiem.html" method="get" autocomplete="off" role="search">
+    <input id="q" name="q" placeholder="Tìm hoa…" aria-label="Tìm hoa"><button type="submit" aria-label="Tìm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4-4"/></svg></button>
+    <div class="suggest" id="suggest"></div>
+  </form>
+  <a class="hd__cart" href="../gio-hang.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="1"/><path d="M3 7l9 6 9-6"/></svg><span>Giỏ hàng</span><em data-count>0</em></a>
+  <button class="hd__menu" type="button" data-act="menu" aria-label="Mở danh mục" aria-expanded="false" aria-controls="mnav"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div></header>
+<nav class="mnav" id="mnav" aria-label="Danh mục trên điện thoại">
+  <button type="button" data-act="close" aria-label="Đóng">×</button>
+  <a href="../index.html">Trang chủ</a>
+  <a href="../bo-hoa.html">Bó hoa</a>
+  <a href="../hoa-cuoi.html">Hoa cưới</a>
+  <a href="../hoa-khai-truong.html">Hoa khai trương</a>
+  <a href="../gio-hoa.html">Giỏ hoa</a>
+  <a href="../binh-hoa.html">Bình hoa</a>
+  <a href="../hop-hoa.html">Hộp hoa</a>
+  <a href="../tim-kiem.html">Tìm hoa theo dịp</a>
+  <a href="../gio-hang.html">Giỏ hàng (<span data-count>0</span>)</a>
+</nav>
+<!-- TemplateBeginEditable name="content" -->
+<main id="page" data-page="">
+  <div class="wrap">Nội dung trang</div>
+</main>
+<!-- TemplateEndEditable -->
+<footer class="ft">
+  <div class="wrap ft__cols">
+    <div>
+      <a class="ft__logo" href="../index.html"><img src="../assets/img/logo-ganh-hoa-trang.png" alt="Gánh Hoa"></a>
+      <p>Tiệm hoa tươi ở phố Yên Phụ, Tây Hồ. Cắm theo đơn mỗi ngày, chụp ảnh bó hoa gửi bạn trước khi giao.</p>
+      <form id="newsForm" novalidate><input name="email" type="email" placeholder="Email nhận mã giảm giá" aria-label="Email"><button type="submit">Gửi</button></form>
+      <p class="ft__msg" id="newsMsg" role="status"></p>
+    </div>
+    <div><h4>Các loại hoa</h4><ul>
+        <li><a href="../bo-hoa.html">Bó hoa</a></li>
+        <li><a href="../hoa-cuoi.html">Hoa cưới</a></li>
+        <li><a href="../hoa-khai-truong.html">Hoa khai trương</a></li>
+        <li><a href="../gio-hoa.html">Giỏ hoa</a></li>
+        <li><a href="../binh-hoa.html">Bình hoa</a></li>
+        <li><a href="../hop-hoa.html">Hộp hoa</a></li>
+    </ul></div>
+    <div><h4>Mua hoa</h4><ul>
+        <li><a href="../tim-kiem.html">Tìm hoa theo dịp</a></li>
+        <li><a href="../gio-hang.html">Giỏ hàng</a></li>
+        <li><a href="../thanh-toan.html">Đặt hoa và thanh toán</a></li>
+    </ul></div>
+    <div><h4>Liên hệ</h4><ul>
+        <li>Phố Yên Phụ, Tây Hồ, Hà Nội</li>
+        <li>Hotline / Zalo: 0987 123 456</li>
+        <li>Mở cửa 7:00 – 21:30 mỗi ngày</li>
+        <li>Thanh toán: tiền mặt khi nhận, chuyển khoản, MoMo</li>
+    </ul></div>
+  </div>
+  <div class="ft__bot"><div class="wrap">© 2026 Gánh Hoa · Bài tập lớn Thiết kế và triển khai website TMĐT-EC21, đề 2311 · Ảnh hoa: ảnh chụp thật của tiệm</div></div>
+</footer>
+<aside class="added" id="added" aria-live="polite" aria-label="Đã thêm vào giỏ hàng"></aside>
+<div class="toast" id="toast" role="status"></div>
+<script src="../assets/js/data.js"></script>
+<script src="../assets/js/shop.js"></script>
+</body>
+</html>

@@ -1,170 +1,125 @@
 <!DOCTYPE html>
-<html lang="vi"><!-- InstanceBegin template="/Templates/khung-hien-hoa.dwt" codeOutsideHTMLIsLocked="false" -->
+<html lang="vi"><!-- InstanceBegin template="/Templates/ganh-hoa.dwt" codeOutsideHTMLIsLocked="false" -->
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- InstanceBeginEditable name="tieu_de" -->
-<title>Đặt hoa – Hiên Hoa</title>
-<meta name="description" content="Hiên Hoa – tiệm hoa tươi thiết kế tại Hà Nội. Bó hoa, hoa cưới, hoa khai trương, giỏ hàng, bình hoa, hộp hoa giao trong 2 giờ.">
+<!-- InstanceBeginEditable name="doctitle" -->
+<title>Đặt hoa – Gánh Hoa</title>
+<meta name="description" content="Gánh Hoa – tiệm hoa tươi ở Hà Nội: bó hoa, hoa cưới, kệ hoa khai trương, giỏ hoa, bình hoa, hộp hoa. Giao nội thành trong 2 giờ.">
 <!-- InstanceEndEditable -->
-<script>try{if(sessionStorage.getItem("hh_seen"))document.documentElement.className+=" seen";if(sessionStorage.getItem("hh_tr"))document.documentElement.className+=" tr"}catch(e){}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Manrope:wght@400;500;600;700;800&family=Dancing+Script:wght@500&display=swap">
+<meta name="theme-color" content="#1d3aa8">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Be+Vietnam+Pro:wght@400;600;700&family=Patrick+Hand&display=swap">
 <link rel="stylesheet" href="assets/css/style.css">
 <link rel="icon" href="assets/img/favicon.png">
-<!-- InstanceBeginEditable name="head_rieng" --><!-- InstanceEndEditable -->
+<!-- InstanceBeginEditable name="head" --><!-- InstanceEndEditable -->
 </head>
 <body>
-<div class="loader" id="loader" aria-hidden="true"><div class="loader__inner">
-  <div class="loader__word"><span style="animation-delay:.05s">H</span><span style="animation-delay:.1s">i</span><span style="animation-delay:.15s">ê</span><span style="animation-delay:.2s">n</span><span style="animation-delay:.25s">&nbsp;</span><span style="animation-delay:.3s">H</span><span style="animation-delay:.35s">o</span><span style="animation-delay:.4s">a</span></div>
-  <div class="loader__bar"><i></i></div><div class="loader__count">000</div></div></div>
-<div class="curtain" id="curtain"></div>
-<div class="notice"><div class="notice__track">
-  <p>Giao hoa nội thành Hà Nội trong <b>2 giờ</b></p>
-  <p>Miễn phí giao cho đơn từ <b>800.000đ</b></p>
-  <p>Nhập <b>HIENHOA10</b> giảm 10% đơn hoa đầu tiên</p>
-</div></div>
-<header class="hd" id="hd">
-  <div class="wrap hd__in">
-    <nav class="hd__nav" aria-label="Menu chính">
-      <button class="hd__ico hd__burger" type="button" data-act="menu" aria-label="Mở menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h16M4 16h11"/></svg></button>
-      <div class="hd__dd"><button type="button">Cửa hàng</button>
-        <div class="mega"><div class="mega__in">
-        <a href="bo-hoa.html"><figure><img src="assets/img/hoa/h13.jpg" alt="" loading="lazy"></figure><b>Bó hoa</b><small>17 mẫu</small></a>
-        <a href="hoa-cuoi.html"><figure><img src="assets/img/hoa/h39.jpg" alt="" loading="lazy"></figure><b>Hoa cưới</b><small>10 mẫu</small></a>
-        <a href="hoa-khai-truong.html"><figure><img src="assets/img/hoa/h19.jpg" alt="" loading="lazy"></figure><b>Hoa khai trương</b><small>7 mẫu</small></a>
-        <a href="gio-hoa.html"><figure><img src="assets/img/hoa/h65.jpg" alt="" loading="lazy"></figure><b>Giỏ hoa</b><small>10 mẫu</small></a>
-        <a href="binh-hoa.html"><figure><img src="assets/img/hoa/h60.jpg" alt="" loading="lazy"></figure><b>Bình hoa</b><small>16 mẫu</small></a>
-        <a href="hop-hoa.html"><figure><img src="assets/img/hoa/h58.jpg" alt="" loading="lazy"></figure><b>Hộp hoa</b><small>14 mẫu</small></a>
-        </div></div>
-      </div>
-      <a href="hoa-cuoi.html">Hoa cưới</a>
-      <a href="hoa-khai-truong.html">Khai trương</a>
-      <a href="tim-kiem.html">Theo dịp</a>
-    </nav>
-    <a class="hd__logo" href="index.html" aria-label="Hiên Hoa – trang chủ"><img class="lg-dark" src="assets/img/logo-hien-hoa.png" alt="Hiên Hoa" width="166" height="46"><img class="lg-light" src="assets/img/logo-hien-hoa-sang.png" alt="" width="166" height="46"></a>
-    <div class="hd__tools">
-      <a class="hd__phone link-u" href="tel:0987123456">0987 123 456</a>
-      <button class="hd__ico" type="button" data-act="search" aria-label="Tìm kiếm"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4-4"/></svg></button>
-      <a class="hd__ico hd__cart" href="gio-hang.html" data-act="cart" aria-label="Giỏ hàng"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><em data-count hidden>0</em></a>
-    </div>
-  </div>
-</header>
-<nav class="mnav" id="mnav" aria-label="Menu điện thoại">
-  <button class="mnav__close" type="button" data-act="close" aria-label="Đóng">×</button>
-  <a href="index.html">Trang chủ<small>✿</small></a>
-  <a href="bo-hoa.html">Bó hoa<small>17 mẫu</small></a>
-  <a href="hoa-cuoi.html">Hoa cưới<small>10 mẫu</small></a>
-  <a href="hoa-khai-truong.html">Hoa khai trương<small>7 mẫu</small></a>
-  <a href="gio-hoa.html">Giỏ hoa<small>10 mẫu</small></a>
-  <a href="binh-hoa.html">Bình hoa<small>16 mẫu</small></a>
-  <a href="hop-hoa.html">Hộp hoa<small>14 mẫu</small></a>
-  <a href="gio-hang.html">Giỏ hàng<small data-count>0</small></a>
-  <p class="mnav__foot">Hotline 0987 123 456 · Mở cửa 7:00 – 21:30</p>
+<div class="top"><div class="wrap"><span>Giao hoa nội thành Hà Nội trong 2 giờ · đặt trước 18:00 giao ngay trong ngày</span><span>Hotline / Zalo: <a href="tel:0987123456">0987 123 456</a></span></div></div>
+<header class="hd"><div class="wrap hd__in">
+  <a class="hd__logo" href="index.html"><img src="assets/img/logo-ganh-hoa.png" alt="Gánh Hoa – hoa tươi giao tận tay ở Hà Nội" width="211" height="52"></a>
+  <nav class="nav" aria-label="Danh mục hoa"><a href="bo-hoa.html">Bó hoa</a><a href="hoa-cuoi.html">Hoa cưới</a><a href="hoa-khai-truong.html">Khai trương</a><a href="gio-hoa.html">Giỏ hoa</a><a href="binh-hoa.html">Bình hoa</a><a href="hop-hoa.html">Hộp hoa</a></nav>
+  <form class="hd__search" action="tim-kiem.html" method="get" autocomplete="off" role="search">
+    <input id="q" name="q" placeholder="Tìm hoa…" aria-label="Tìm hoa"><button type="submit" aria-label="Tìm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4-4"/></svg></button>
+    <div class="suggest" id="suggest"></div>
+  </form>
+  <a class="hd__cart" href="gio-hang.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="1"/><path d="M3 7l9 6 9-6"/></svg><span>Giỏ hàng</span><em data-count>0</em></a>
+  <button class="hd__menu" type="button" data-act="menu" aria-label="Mở danh mục" aria-expanded="false" aria-controls="mnav"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div></header>
+<nav class="mnav" id="mnav" aria-label="Danh mục trên điện thoại">
+  <button type="button" data-act="close" aria-label="Đóng">×</button>
+  <a href="index.html">Trang chủ</a>
+  <a href="bo-hoa.html">Bó hoa</a>
+  <a href="hoa-cuoi.html">Hoa cưới</a>
+  <a href="hoa-khai-truong.html">Hoa khai trương</a>
+  <a href="gio-hoa.html">Giỏ hoa</a>
+  <a href="binh-hoa.html">Bình hoa</a>
+  <a href="hop-hoa.html">Hộp hoa</a>
+  <a href="tim-kiem.html">Tìm hoa theo dịp</a>
+  <a href="gio-hang.html">Giỏ hàng (<span data-count>0</span>)</a>
 </nav>
-<div class="search" id="search" role="dialog" aria-label="Tìm kiếm hoa">
-  <button class="search__close" type="button" data-act="close" aria-label="Đóng">×</button>
-  <div class="search__box">
-    <form action="tim-kiem.html" method="get"><input id="searchIn" name="q" placeholder="Tìm bó hoa, hoa hồng, lan…" autocomplete="off" aria-label="Từ khóa"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4-4"/></svg></form>
-    <div class="search__tags"><a class="chip" href="tim-kiem.html?dip=sinh-nhat">Sinh nhật</a><a class="chip" href="tim-kiem.html?dip=ky-niem">Kỷ niệm</a><a class="chip" href="tim-kiem.html?dip=tinh-yeu">Tình yêu</a><a class="chip" href="tim-kiem.html?dip=chuc-mung">Chúc mừng</a><a class="chip" href="tim-kiem.html?dip=cam-on">Cảm ơn</a><a class="chip" href="tim-kiem.html?dip=tot-nghiep">Tốt nghiệp</a><a class="chip" href="tim-kiem.html?dip=cuoi-hoi">Cưới hỏi</a><a class="chip" href="tim-kiem.html?dip=khai-truong">Khai trương</a></div>
-    <div class="search__res" id="searchRes"></div>
-  </div>
-</div>
-<!-- InstanceBeginEditable name="noi_dung" -->
+<!-- InstanceBeginEditable name="content" -->
 <main id="page" data-page="checkout">
-  <div class="wrap" style="padding-top:50px">
-    <nav class="crumb" aria-label="Đường dẫn"><a href="index.html">Trang chủ</a><span><a href="gio-hang.html">Giỏ hàng</a></span><span>Đặt hoa</span></nav>
-    <div class="stepsbar" id="steps"><span class="ok"><i>✓</i>Giỏ hàng</span><b></b><span class="on"><i>2</i>Thông tin</span><b></b><span><i>3</i>Hoàn tất</span></div>
-    <h1 class="page-title" id="coTitle">Gửi hoa <em>đến ai?</em></h1>
-    <div id="coView">
-      <div class="co">
-        <form id="coForm" novalidate>
-          <input type="hidden" name="code">
-          <section class="co__sec"><h2><i>1</i>Người gửi</h2>
-            <div class="f"><label for="sname">Họ và tên</label><input id="sname" name="sname" autocomplete="name" placeholder="Nguyễn Thu Trang"><small class="err"></small></div>
-            <div class="f2"><div class="f"><label for="sphone">Số điện thoại</label><input id="sphone" name="sphone" type="tel" autocomplete="tel" placeholder="09xx xxx xxx"><small class="err"></small></div>
-            <div class="f"><label for="email">Email (không bắt buộc)</label><input id="email" name="email" type="email" autocomplete="email" placeholder="ban@email.com"><small class="err"></small></div></div>
-          </section>
-          <section class="co__sec"><h2><i>2</i>Người nhận</h2>
-            <label class="check"><input type="checkbox" name="self"> Tôi là người nhận hoa</label>
-            <div class="f2"><div class="f"><label for="rname">Tên người nhận</label><input id="rname" name="rname" placeholder="Tên người nhận"><small class="err"></small></div>
-            <div class="f"><label for="rphone">Điện thoại người nhận</label><input id="rphone" name="rphone" type="tel" placeholder="09xx xxx xxx"><small class="err"></small></div></div>
-            <div class="f"><label for="address">Địa chỉ</label><input id="address" name="address" autocomplete="street-address" placeholder="Số nhà, ngõ, đường, phường"><small class="err"></small></div>
-            <div class="f"><label for="district">Quận / huyện (Hà Nội)</label><select id="district" name="district"><option value="">Chọn quận / huyện</option><optgroup label="Nội thành – miễn phí đơn từ 800k"><option data-zone="in">Ba Đình</option><option data-zone="in">Hoàn Kiếm</option><option data-zone="in">Tây Hồ</option><option data-zone="in">Đống Đa</option><option data-zone="in">Hai Bà Trưng</option><option data-zone="in">Cầu Giấy</option><option data-zone="in">Thanh Xuân</option><option data-zone="in">Hoàng Mai</option><option data-zone="in">Long Biên</option><option data-zone="in">Nam Từ Liêm</option><option data-zone="in">Bắc Từ Liêm</option><option data-zone="in">Hà Đông</option></optgroup><optgroup label="Ngoại thành – 60.000đ"><option data-zone="out">Gia Lâm</option><option data-zone="out">Đông Anh</option><option data-zone="out">Thanh Trì</option><option data-zone="out">Hoài Đức</option><option data-zone="out">Sóc Sơn</option></optgroup></select><small class="err"></small></div>
-          </section>
-          <section class="co__sec"><h2><i>3</i>Thời gian giao</h2>
-            <div class="f" style="max-width:260px"><label for="date">Ngày giao</label><input id="date" name="date" type="date"><small class="err"></small></div>
-            <p style="font-size:12.5px;font-weight:700;margin-bottom:8px">Khung giờ</p>
-            <div class="slots"><label><input type="radio" name="slot" value="08:00 – 10:00"><span>08:00 – 10:00</span></label><label><input type="radio" name="slot" value="10:00 – 12:00"><span>10:00 – 12:00</span></label><label><input type="radio" name="slot" value="13:00 – 15:00"><span>13:00 – 15:00</span></label><label><input type="radio" name="slot" value="15:00 – 17:00"><span>15:00 – 17:00</span></label><label><input type="radio" name="slot" value="17:00 – 19:00"><span>17:00 – 19:00</span></label><label><input type="radio" name="slot" value="19:00 – 21:00"><span>19:00 – 21:00</span></label></div>
-            <label class="check" style="margin-top:16px"><input type="checkbox" name="express"> Giao hỏa tốc trong 2 giờ (+50.000đ, chỉ trong ngày)</label>
-          </section>
-          <section class="co__sec"><h2><i>4</i>Lời nhắn trên thiệp</h2>
-            <div class="card-msg">
-              <div><div class="f"><label for="msg">Lời nhắn <small class="muted" id="msgLeft"></small></label><textarea id="msg" name="msg" rows="5" maxlength="200" placeholder="Chúc em sinh nhật thật nhiều niềm vui…"></textarea></div>
-              <label class="check"><input type="checkbox" name="anon"> Giấu tên người gửi</label>
-              <div class="f"><label for="note">Ghi chú cho tiệm</label><textarea id="note" name="note" rows="2" placeholder="Ví dụ: gọi trước 15 phút"></textarea></div></div>
-              <div class="paper-card" aria-label="Xem trước thiệp"><p id="cardText"></p><small id="cardFrom"></small></div>
-            </div>
-          </section>
-          <section class="co__sec"><h2><i>5</i>Thanh toán</h2>
-            <div class="pay">
-              <label><input type="radio" name="pay" value="Thanh toán khi nhận hoa (COD)" checked><span><b>Thanh toán khi nhận hoa</b><small>Người nhận hoặc bạn trả tiền mặt cho shipper</small></span></label>
-              <label><input type="radio" name="pay" value="Chuyển khoản"><span><b>Chuyển khoản ngân hàng</b><small>Tiệm cắm hoa ngay khi nhận được chuyển khoản</small></span></label>
-              <div class="bank" id="bank" hidden>Techcombank · STK <b>1903 2311 2026</b> · HIEN HOA FLOWER ATELIER<br>Nội dung: <b>số điện thoại người gửi</b></div>
-              <label><input type="radio" name="pay" value="Ví MoMo"><span><b>Ví MoMo</b><small>Tiệm gửi mã QR thanh toán qua Zalo</small></span></label>
-            </div>
-          </section>
-        </form>
-        <aside class="panel co__sum" id="coSum"></aside>
-      </div>
-    </div>
+  <div class="wrap">
+    <nav class="crumb crumb--dark" aria-label="Đường dẫn"><a href="index.html">Trang chủ</a><a href="gio-hang.html">Giỏ hàng</a>Đặt hoa</nav>
+    <h1 class="page-h" id="coTitle">Viết bưu thiếp</h1>
+    <p class="steps" id="steps" style="margin:-14px 0 24px"><span>Giỏ hàng</span>›<span class="on">Thông tin giao hoa</span>›<span>Hoàn tất</span></p>
+    <div id="coView"><div class="co">
+      <form id="coForm" novalidate>
+        <input type="hidden" name="code">
+        <div class="postcard">
+          <div class="postcard__msg">
+            <h2>Lời nhắn trên thiệp</h2>
+            <textarea class="hand" id="msg" name="msg" maxlength="200" aria-label="Lời nhắn trên thiệp (tối đa 200 ký tự)" placeholder="Chúc em sinh nhật thật vui…"></textarea>
+            <p class="hint" id="msgLeft"></p>
+            <label class="check"><input type="checkbox" name="anon"> Không ghi tên người gửi trên thiệp</label>
+          </div>
+          <div class="postcard__to">
+            <div class="postcard__stampbox" id="stampBox"><div class="stamp"><img id="stampImg" src="assets/img/hoa/h13.jpg" alt="" style="width:100%;aspect-ratio:4/5;object-fit:cover"></div><img class="pmk" src="assets/img/dau-giao-2-gio.png" alt=""></div>
+            <h2>Gửi đến</h2>
+            <label class="check"><input type="checkbox" name="self"> Tôi là người nhận</label>
+            <div class="f"><label for="rname">Tên người nhận</label><input id="rname" name="rname" autocomplete="off"><small class="err"></small></div>
+            <div class="f"><label for="rphone">Điện thoại người nhận</label><input id="rphone" name="rphone" type="tel" inputmode="tel"><small class="err"></small></div>
+            <div class="f"><label for="address">Địa chỉ (số nhà, ngõ, đường, phường)</label><input id="address" name="address" autocomplete="street-address"><small class="err"></small></div>
+            <div class="f"><label for="district">Quận / huyện, Hà Nội</label><select id="district" name="district"><option value="">Chọn quận / huyện</option><optgroup label="Nội thành"><option data-zone="in">Ba Đình</option><option data-zone="in">Hoàn Kiếm</option><option data-zone="in">Tây Hồ</option><option data-zone="in">Đống Đa</option><option data-zone="in">Hai Bà Trưng</option><option data-zone="in">Cầu Giấy</option><option data-zone="in">Thanh Xuân</option><option data-zone="in">Hoàng Mai</option><option data-zone="in">Long Biên</option><option data-zone="in">Nam Từ Liêm</option><option data-zone="in">Bắc Từ Liêm</option><option data-zone="in">Hà Đông</option></optgroup><optgroup label="Ngoại thành (phí 60.000đ)"><option data-zone="out">Gia Lâm</option><option data-zone="out">Đông Anh</option><option data-zone="out">Thanh Trì</option><option data-zone="out">Hoài Đức</option><option data-zone="out">Sóc Sơn</option></optgroup></select><small class="err"></small></div>
+          </div>
+        </div>
+        <section class="panel"><h2>Người đặt</h2>
+          <div class="f2"><div class="f"><label for="sname">Họ và tên</label><input id="sname" name="sname" autocomplete="name"><small class="err"></small></div>
+          <div class="f"><label for="sphone">Số điện thoại</label><input id="sphone" name="sphone" type="tel" inputmode="tel" autocomplete="tel"><small class="err"></small></div></div>
+          <div class="f"><label for="email">Email (không bắt buộc)</label><input id="email" name="email" type="email" autocomplete="email"><small class="err"></small></div>
+        </section>
+        <section class="panel"><h2>Ngày và giờ giao</h2>
+          <div class="f" style="max-width:240px"><label for="date">Ngày giao</label><input id="date" name="date" type="date"><small class="err"></small></div>
+          <div class="slots" role="radiogroup" aria-label="Khung giờ giao"><label><input type="radio" name="slot" value="08:00 – 10:00"><span>08:00<small>ĐẾN 10:00</small></span></label><label><input type="radio" name="slot" value="10:00 – 12:00"><span>10:00<small>ĐẾN 12:00</small></span></label><label><input type="radio" name="slot" value="13:00 – 15:00"><span>13:00<small>ĐẾN 15:00</small></span></label><label><input type="radio" name="slot" value="15:00 – 17:00"><span>15:00<small>ĐẾN 17:00</small></span></label><label><input type="radio" name="slot" value="17:00 – 19:00"><span>17:00<small>ĐẾN 19:00</small></span></label><label><input type="radio" name="slot" value="19:00 – 21:00"><span>19:00<small>ĐẾN 21:00</small></span></label></div>
+          <label class="check"><input type="checkbox" name="express"> Giao hỏa tốc trong 2 giờ (+50.000đ, chỉ trong ngày)</label>
+          <div class="f" style="margin-top:8px"><label for="note">Ghi chú cho shop</label><input id="note" name="note" placeholder="Ví dụ: gọi trước khi giao 15 phút"></div>
+        </section>
+        <section class="panel pay"><h2>Thanh toán</h2>
+          <label><input type="radio" name="pay" value="Tiền mặt khi nhận hoa" checked><span>Tiền mặt khi nhận hoa<small>Người nhận hoặc bạn trả cho người giao hàng</small></span></label>
+          <label><input type="radio" name="pay" value="Chuyển khoản"><span>Chuyển khoản ngân hàng<small>Shop cắm hoa ngay khi nhận được tiền</small></span></label>
+          <div class="bank" id="bank" hidden>Techcombank · STK 1903 2311 2026 · GANH HOA<br>Nội dung chuyển khoản: số điện thoại người đặt</div>
+          <label><input type="radio" name="pay" value="Ví MoMo"><span>Ví MoMo<small>Shop gửi mã QR qua Zalo sau khi xác nhận đơn</small></span></label>
+        </section>
+      </form>
+      <aside class="co-side card" id="coSum"></aside>
+    </div></div>
   </div>
 </main>
 <!-- InstanceEndEditable -->
 <footer class="ft">
-  <div class="wrap">
-    <div class="ft__top">
-      <div class="ft__news">
-        <p>Nhận lịch hoa theo mùa<br>và ưu đãi riêng mỗi tháng.</p>
-        <form id="newsForm" novalidate><input name="email" type="email" placeholder="Email của bạn" aria-label="Email"><button type="submit">Đăng ký →</button></form>
-        <small></small>
-      </div>
-      <div><h5>Cửa hàng</h5><ul>
+  <div class="wrap ft__cols">
+    <div>
+      <a class="ft__logo" href="index.html"><img src="assets/img/logo-ganh-hoa-trang.png" alt="Gánh Hoa"></a>
+      <p>Tiệm hoa tươi ở phố Yên Phụ, Tây Hồ. Cắm theo đơn mỗi ngày, chụp ảnh bó hoa gửi bạn trước khi giao.</p>
+      <form id="newsForm" novalidate><input name="email" type="email" placeholder="Email nhận mã giảm giá" aria-label="Email"><button type="submit">Gửi</button></form>
+      <p class="ft__msg" id="newsMsg" role="status"></p>
+    </div>
+    <div><h4>Các loại hoa</h4><ul>
         <li><a href="bo-hoa.html">Bó hoa</a></li>
         <li><a href="hoa-cuoi.html">Hoa cưới</a></li>
         <li><a href="hoa-khai-truong.html">Hoa khai trương</a></li>
         <li><a href="gio-hoa.html">Giỏ hoa</a></li>
         <li><a href="binh-hoa.html">Bình hoa</a></li>
         <li><a href="hop-hoa.html">Hộp hoa</a></li>
-      </ul></div>
-      <div><h5>Hỗ trợ</h5><ul>
-        <li><a href="gio-hang.html">Giỏ hàng của bạn</a></li>
+    </ul></div>
+    <div><h4>Mua hoa</h4><ul>
         <li><a href="tim-kiem.html">Tìm hoa theo dịp</a></li>
-        <li><a href="#">Chính sách giao hoa</a></li>
-        <li><a href="#">Đổi hoa trong 8 giờ</a></li>
-        <li><a href="#">Bảo mật thông tin</a></li>
-      </ul></div>
-      <div><h5>Ghé tiệm</h5><ul>
-        <li>18 ngõ 12 Yên Phụ, Tây Hồ, Hà Nội</li>
+        <li><a href="gio-hang.html">Giỏ hàng</a></li>
+        <li><a href="thanh-toan.html">Đặt hoa và thanh toán</a></li>
+    </ul></div>
+    <div><h4>Liên hệ</h4><ul>
+        <li>Phố Yên Phụ, Tây Hồ, Hà Nội</li>
         <li>Hotline / Zalo: 0987 123 456</li>
-        <li>hello@hienhoa.vn</li>
         <li>Mở cửa 7:00 – 21:30 mỗi ngày</li>
-      </ul><div class="ft__pay"><span>COD</span><span>VISA</span><span>MoMo</span><span>VNPAY</span><span>Chuyển khoản</span></div></div>
-    </div>
+        <li>Thanh toán: tiền mặt khi nhận, chuyển khoản, MoMo</li>
+    </ul></div>
   </div>
-  <div class="ft__big" aria-hidden="true">Hiên Hoa</div>
-  <div class="ft__bot"><div class="wrap" style="display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;width:100%"><span>© 2026 Hiên Hoa Flower Atelier · Bài tập lớn Thiết kế và triển khai website TMĐT-EC21 – Đề 2311</span><span>Ảnh: hoa thật chụp tại tiệm</span></div></div>
+  <div class="ft__bot"><div class="wrap">© 2026 Gánh Hoa · Bài tập lớn Thiết kế và triển khai website TMĐT-EC21, đề 2311 · Ảnh hoa: ảnh chụp thật của tiệm</div></div>
 </footer>
-<div class="veil" id="veil"></div>
-<aside class="drawer" id="drawer" aria-label="Giỏ hàng">
-  <div class="drawer__head"><h3>Giỏ hàng (<span id="drawerN">0</span>)</h3><button type="button" data-act="close" aria-label="Đóng">×</button></div>
-  <div class="drawer__body" id="drawerBody"></div>
-  <div class="drawer__foot" id="drawerFoot"></div>
-</aside>
+<aside class="added" id="added" aria-live="polite" aria-label="Đã thêm vào giỏ hàng"></aside>
 <div class="toast" id="toast" role="status"></div>
 <script src="assets/js/data.js"></script>
 <script src="assets/js/shop.js"></script>
-<script src="assets/js/motion.js"></script>
 </body>
 <!-- InstanceEnd --></html>
